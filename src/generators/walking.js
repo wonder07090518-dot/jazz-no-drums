@@ -10,7 +10,7 @@ function notesFor(pcs) {
     set.has(n % 12),
   );
 }
-function choose(candidates, previous, direction, random, target) {
+function choose(candidates, previous, direction, random, target, run = 0) {
   const scored = candidates
     .filter((n) => n !== previous)
     .map((n) => {
@@ -21,11 +21,12 @@ function choose(candidates, previous, direction, random, target) {
         n,
         cost:
           leap +
-          (leap > 7 ? 20 : 0) +
+          (leap > 7 ? 60 : 0) +
+          (run >= 2 && Math.sign(n - previous) === direction ? 65 : 0) +
           edge +
           trend +
           (target == null ? 0 : Math.abs(n - target) * 0.3) +
-          random() * 0.8,
+          random() * 8,
       };
     });
   scored.sort((a, b) => a.cost - b.cost);
@@ -34,7 +35,7 @@ function choose(candidates, previous, direction, random, target) {
 export function walking(bars, style = "swing", swing = 50, seed = 1) {
   const out = [];
   let prev = 40,
-    direction = 1;
+    direction = 1, run = 0;
   for (const x of context(bars, seed)) {
     if (x.bar.part === "solo") continue;
     for (let beat = 0; beat < x.beats; beat++) {
@@ -50,16 +51,20 @@ export function walking(bars, style = "swing", swing = 50, seed = 1) {
         !next.noChord && (beat + 1 >= x.beats || key(next) !== key(c));
       let note;
       if (start) {
-        note = choose(notesFor([c.bass ?? c.root]), prev, direction, x.random);
+        note = choose(notesFor([c.bass ?? c.root]), prev, direction, x.random, undefined, run);
       } else if (approach) {
         const root = next.bass ?? next.root;
         note = choose(
-          notesFor([root - 1, root + 1, root - 2, root + 2, root + 7]),
+          notesFor([root - 1, root + 1]),
           prev,
           direction,
           x.random,
           nearest(root, prev),
+          run,
         );
+      } else if (beat === 2) {
+        const intervals = c.intervals ?? [0, 4, 7, 10];
+        note = choose(notesFor(intervals.filter(i => i !== 0).map(i => c.root + i)), prev, direction, x.random, undefined, run);
       } else {
         const intervals = c.intervals ?? [0, 4, 7, 10];
         const scale =
@@ -71,15 +76,19 @@ export function walking(bars, style = "swing", swing = 50, seed = 1) {
           prev,
           direction,
           x.random,
+          undefined,
+          run,
         );
       }
-      if (note !== prev) direction = Math.sign(note - prev);
-      if (note <= 33) direction = 1;
-      if (note >= 48) direction = -1;
+      if (note !== prev) {
+        const nextDirection = Math.sign(note - prev);
+        run = nextDirection === direction ? run + 1 : 1;
+        direction = nextDirection;
+      }
       out.push(
         event(
           x.offset + beat,
-          Math.min(0.9, x.beats - beat),
+          Math.min(beat === 1 && !approach && (x.bar.bpm ?? 120) < 200 && x.index % 32 === 15 ? 0.48 : 0.92, x.beats - beat),
           1,
           note,
           beat % 2 ? 90 : 100,
@@ -92,7 +101,7 @@ export function walking(bars, style = "swing", swing = 50, seed = 1) {
       if (
         (x.bar.bpm ?? 120) <= 200 &&
         beat === 2 &&
-        x.random() < 0.12 &&
+        x.random() < 0.06 &&
         beat + 1 < x.beats
       ) {
         const ghost = Math.max(28, Math.min(55, note + (direction || 1)));

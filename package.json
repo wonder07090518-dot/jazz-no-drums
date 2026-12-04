@@ -9,9 +9,11 @@
     "dev": "node tools/server.mjs",
     "test": "node --test",
     "pack": "node tools/pack.mjs",
-    "build-library": "node tools/build-library.mjs"
+    "build-library": "node tools/build-library.mjs && node tools/build-melodies.mjs"
   },
   "dependencies": {
+    "@xmldom/xmldom": "^0.9.12",
+    "fflate": "^0.8.3",
     "spessasynth_lib": "latest"
   },
   "devDependencies": {

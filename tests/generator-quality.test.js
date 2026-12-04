@@ -75,3 +75,21 @@ test("钢琴和声、变化的节奏、摇摆与快速收紧", () => {
   assert.equal(swung(0.5, 100), 0.75);
   assert.ok(swung(0.5, 100, 250) < 0.75);
 });
+
+test('walking 百二十首固定种子指标与不规则小节', async () => {
+  const { statistics } = await import('../tools/walking-stats.mjs');
+  const { readFileSync } = await import('node:fs');
+  const songs = JSON.parse(readFileSync(new URL('../data/library.json', import.meta.url))).filter(s => s.timeSignature === '4/4' && s.beats === 4).slice(0, 120);
+  assert.equal(songs.length, 120);
+  const m = statistics(songs);
+  assert.ok(m.approach[0] / m.approach[1] >= .9);
+  assert.ok(m.root[0] / m.root[1] >= .95);
+  assert.ok(m.third[0] / m.third[1] >= .7);
+  assert.ok(m.leap[0] / m.leap[1] < .03);
+  assert.ok(m.runs * 100 / m.bars < 1);
+  assert.ok(m.identical[0] / m.identical[1] < .02);
+  const odd = [{beats:3,chords:['Dm7','G7'],bpm:120},{beats:3,chords:['Cmaj7'],bpm:120}];
+  const result = walking(odd, 'swing', 50, 7);
+  assert.ok(result.length && result.every(e => e.t >= 0 && e.t + e.dur <= 6.03));
+  assert.ok(result.some(e => Math.abs(e.t-2) < .04 && e.note % 12 === 7));
+});

@@ -34,10 +34,19 @@ npm run pack
 
 ## 数据与版权
 
-初始化从 [JazzStandards](https://github.com/mikeoliphant/JazzStandards) 下载曲谱数据，并生成本地曲库。上游数据没有声明开源许可；原始数据和生成曲库不随本仓库发布。曲库使用和弦进行，不含旋律或录音，仅供个人练习；使用者应自行确认适用的版权规定。内置示范曲库另见 `data/builtin-starter.json`。
+初始化从 [JazzStandards](https://github.com/mikeoliphant/JazzStandards) 下载曲谱数据，并生成本地曲库。上游数据没有声明开源许可；原始数据和生成曲库不随本仓库发布。曲库使用和弦进行，不含录音，仅供个人练习；使用者应自行确认适用的版权规定。内置示范曲库另见 `data/builtin-starter.json`。
 
 音色库 [GeneralUser GS](https://github.com/mrbumpy409/GeneralUser-GS) 在初始化时下载，不提交到仓库。第三方许可和来源见 [THIRD_PARTY.md](THIRD_PARTY.md)。
 
 ## 开发和致谢
 
 `npm test` 运行纯逻辑测试；`node tools/render-check.mjs` 使用本机 Chrome 录制测试音频并生成截图。感谢 SpessaSynth、GeneralUser GS、Electron、JazzStandards 和所有贡献者。
+
+
+## 萨克斯主旋律（head）
+
+- 第 1 遍和最后一遍由次中音萨克斯（独立通道，GM 66）吹主旋律，中间遍是独奏/对奏；和弦谱每个小节标明「主旋律」「独奏」「你独奏」。
+- 旋律数据只来自公开的公有领域乐谱集：[OpenEWLD](https://github.com/00sapo/OpenEWLD)（MusicXML，公有领域声明）和 [Freed Jazz](https://github.com/richardjs/freed-jazz)（美国公有领域爵士标准曲，MuseScore）。`npm run setup` 时下载到本机并与和弦谱对齐生成 `data/melodies.json`，**不随仓库发布**。对齐不可靠的曲子宁可舍弃。
+- 当前能对齐的曲目数见 `data/melody-report.json`（约 87 首）。其余曲目在列表里标「无主旋律」，可选「即兴萨克斯」（算法按和弦生成，**不是原曲旋律**）。
+- 有自己的谱子（MIDI/MusicXML）可点「导入主旋律」，只保存在本机。
+- 乐曲的公有领域状况因国家而异，请自行确认；仅供个人练习。

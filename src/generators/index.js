@@ -1,3 +1,4 @@
+import { melodyEvents, improvSax } from "./sax.js";
 import { walking } from "./walking.js";
 import { twoFeel } from "./twoFeel.js";
 import { bossa } from "./bossa.js";
@@ -87,4 +88,10 @@ export function generate(bars, style = "swing", swing = 50, seed = 1) {
       ),
   );
   return events.sort((a, b) => a.t - b.t);
+}
+
+// The caller chooses either a licensed head or explicitly labelled improvisation.
+export function generateWithMelody(bars, {style = 'swing', swing = 50, seed = 1, melody, improv = false, ...options} = {}) {
+  const sax = improv ? improvSax(bars, {style, swing, seed, ...options}) : melodyEvents(melody, bars, {style, swing, seed, ...options});
+  return [...generate(bars, style, swing, seed), ...sax].sort((a, b) => a.t - b.t);
 }

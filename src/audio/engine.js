@@ -1,6 +1,8 @@
 import { WorkletSynthesizer } from "/node_modules/spessasynth_lib/dist/index.js";
 import { generate } from "../generators/index.js";
 import { expand } from "../arrangement/expand.js";
+import { createSynthMix, setMixGains, synthForChannel, setSaxVolume } from "./mix.js";
+import { arrangeBar, saxForBar, pickupEvents } from "./arrangement.js";
 import { beatSeconds, foldNote } from "./scheduler.js";
 
 export class AudioEngine {
@@ -25,14 +27,11 @@ export class AudioEngine {
     const bank = await response.arrayBuffer();
     if (bank.byteLength < 20000000)
       throw new Error("音色库不完整，请重新运行初始化（npm run setup）。");
-    this.synth = new WorkletSynthesizer(this.ctx);
-    await this.synth.soundBankManager.addSoundBank(bank, "main");
-    await this.synth.isReady;
-    this.master = this.ctx.createGain();
-    this.synth.connect(this.master);
-    this.master.connect(this.ctx.destination);
+    ({ synth: this.synth, bassSynth: this.bassSynth, bus: this.bus } = await createSynthMix(this.ctx, WorkletSynthesizer, bank));
+    this.master = this.bus.master;
     this.synth.programChange(0, 0);
-    this.synth.programChange(1, 32);
+    this.synth.programChange(2, 66);
+    this.bassSynth.programChange(1, 32);
     await this.ctx.resume();
   }
   mix(options) {
@@ -40,28 +39,15 @@ export class AudioEngine {
     this.options = { ...this.options, ...options };
     if (this.playing) this.options.bpm = activeBpm;
     if (!this.synth) return;
-    this.master.gain.setTargetAtTime(
-      Number(this.options.master ?? 0.8),
-      this.ctx.currentTime,
-      0.02,
-    );
-    this.synth.controllerChange(
-      0,
-      7,
-      Math.round(127 * Number(this.options.piano ?? 0.7)),
-    );
-    this.synth.controllerChange(
-      1,
-      7,
-      Math.round(127 * Number(this.options.bass ?? 1)),
-    );
+    setMixGains(this.bus, {...this.options, piano: 1}, this.ctx.currentTime);
     this.synth.controllerChange(
       0,
       10,
       Math.round(Number(this.options.pan ?? 64)),
     );
     this.synth.programChange(0, Number(this.options.pianoProgram ?? 0));
-    this.synth.programChange(1, Number(this.options.bassProgram ?? 32));
+    this.bassSynth.programChange(1, Number(this.options.bassProgram ?? 32));
+    setSaxVolume(this.synth, this.options);
   }
   async play(song, options = {}) {
     await this.init();
@@ -101,6 +87,12 @@ export class AudioEngine {
         : options.intro === "two"
           ? (song.beats || 4) * 2
           : 4;
+    const pickup = Number(options.melody?.pickupBeats || 0);
+    const needed = Math.ceil(pickup);
+    this.silentCount = this.countRemaining < needed;
+    this.countRemaining = options.intro === "piano" ? this.countRemaining : Math.max(this.countRemaining, needed);
+    this.pickupCount = this.countRemaining;
+    this.pickupEvents = pickupEvents(options.melody, this.countRemaining, {...options, barBeats:song.beats || 4});
     if (options.intro === "piano") {
       const intro = expand(song, { choruses: 1 })
         .slice(-2)
@@ -138,7 +130,13 @@ export class AudioEngine {
       const time = this.nextTime,
         seconds = beatSeconds(this.options.bpm || this.song.bpm);
       if (this.countRemaining > 0) {
-        this.click(time, this.countRemaining === 1);
+        if (!this.silentCount) this.click(time, this.countRemaining === 1);
+        const countBeat = this.pickupCount - this.countRemaining;
+        for (const event of this.pickupEvents.filter(e => e.t >= countBeat && e.t < countBeat + 1)) {
+          const at = time + (event.t - countBeat) * seconds;
+          this.synth.noteOn(2, event.note, event.vel, {time:at});
+          this.synth.noteOff(2, event.note, {time:at + event.dur * seconds});
+        }
         this.timeline.push({ time, count: this.countRemaining });
         this.countRemaining--;
         this.nextTime += seconds;
@@ -156,7 +154,7 @@ export class AudioEngine {
         }
       }
       const originalBar = this.queue[this.index];
-      const bar = this.cycle ? { ...originalBar, chorus: originalBar.chorus + this.cycle * (Number(this.options.choruses) || 8) } : originalBar;
+      const bar = {...arrangeBar(this.cycle ? { ...originalBar, chorus: originalBar.chorus + this.cycle * (Number(this.options.choruses) || 8) } : originalBar, this.options), bpm: Number(this.options.bpm) || this.song.bpm};
       if (this.beat === 0) {
         let generationBar = bar;
         if (bar.part === "solo" && this.options.soloHint !== "silent")
@@ -198,7 +196,11 @@ export class AudioEngine {
           this.events.push(...cue);
           this.events.sort((a, b) => a.t - b.t);
         }
-        if (bar.intro) this.events = this.events.filter((e) => e.channel === 0);
+        if (next && (next.chorus !== bar.chorus || bar.intro && !next.intro) && arrangeBar(next, this.options).head && this.options.melody)
+          this.events.push(...pickupEvents(this.options.melody, bar.beats, {...this.options, barBeats:bar.beats}));
+        this.events.push(...saxForBar(bar, {...this.options, feel: this.song.feel}, `sax-${bar.chorus}-${bar.songIndex}`));
+        this.events.sort((a,b) => a.t-b.t);
+        if (bar.intro) this.events = this.events.filter((e) => e.channel === 0 || e.channel === 2);
         this.eventIndex = 0;
       }
       this.timeline.push({ time, bar, beat: this.beat, index: this.index });
@@ -218,15 +220,16 @@ export class AudioEngine {
         const note = foldNote(
           event.note,
           event.channel,
-          this.options.transpose,
+          event.alreadyTransposed ? 0 : this.options.transpose,
         );
-        this.synth.noteOn(
+        const voice = synthForChannel(this.synth, this.bassSynth, event.channel);
+        voice.noteOn(
           event.channel,
           note,
           Math.max(1, Math.min(127, event.vel)),
           { time: at },
         );
-        this.synth.noteOff(event.channel, note, {
+        voice.noteOff(event.channel, note, {
           time: at + Math.max(0.03, Math.min(event.dur, bar.beats - event.t) * seconds),
         });
         this.stats.push({ channel: event.channel, note });
@@ -285,6 +288,7 @@ export class AudioEngine {
     if (this.synth) {
       this.ctx.resume();
       this.synth.stopAll(false);
+      this.bassSynth.stopAll(false);
     }
     this.timeline = [];
   }

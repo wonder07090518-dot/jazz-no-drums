@@ -1,3 +1,7 @@
+import { parseMidi, parseMusicXml } from "../melody/import.js";
+import { normalizeTitle } from "../melody/title.js";
+import { isHead } from "../audio/arrangement.js";
+import { DEFAULT_BASS, migrateMixSettings } from "../audio/mix.js";
 import { exportWav } from "../audio/export.js";
 import { AudioEngine } from "../audio/engine.js";
 import { expand } from "../arrangement/expand.js";
@@ -5,6 +9,10 @@ import { FEELS, TIPS, filterSongs, sortSongs } from "./library.js";
 const $ = (id) => document.getElementById(id);
 const engine = new AudioEngine();
 window.jazzEngine = engine;
+let melodies = {};
+let imported = readImported();
+function readImported() { try { return JSON.parse(localStorage.getItem("importedMelodies")) || {}; } catch { return {}; } }
+const melodyFor = s => imported[normalizeTitle(s.title)] || melodies[normalizeTitle(s.title)];
 let songs = [],
   filtered = [],
   song,
@@ -22,8 +30,18 @@ for (const [key, value] of Object.entries(persisted)) localStorage.setItem(key, 
 function persist(key, value) { localStorage.setItem(key, JSON.stringify(value)); if (window.desktop) { persisted[key] = value; window.desktop.writeSettings({ ...persisted }); } }
 let favorites = read("favorites", []),
   recents = read("recents", []),
-  saved = read("settings", {});
+  saved = migrateMixSettings(read("settings", {}));
+persist("settings", saved);
+$("bass").max = "2";
+$("bass").value = DEFAULT_BASS;
+$("bassProgram").options[0].textContent = "立式贝斯（默认）";
+for (const [value, label] of [[34, "拨片电贝斯"], [35, "无品电贝斯"], [43, "低音提琴"]]) $("bassProgram").add(new Option(label, value));
+const bassBoost = document.createElement("button");
+bassBoost.textContent = "贝斯突出";
+$("onlyBass").before(bassBoost);
+bassBoost.onclick = () => { $("piano").value = 0.7; $("bass").value = 1.7; engine.mix(options()); save(); };
 const settingsIds = [
+  "sax", "saxEnabled", "headEvery", "soloSax", "noMelody",
   "style",
   "choruses",
   "infinite",
@@ -61,6 +79,7 @@ function options() {
   const result = {};
   for (const id of settingsIds)
     result[id] = $(id).type === "checkbox" ? $(id).checked : $(id).value;
+  result.melody = song ? melodyFor(song) : null;
   result.bpm = Number($("bpm").value);
   result.startBar = startBar;
   result.rangeStart = Math.max(0, Number(result.rangeStart) - 1);
@@ -69,8 +88,10 @@ function options() {
 }
 function save() {
   if (!song) return;
+  const { melody: _melody, ...settings } = options();
   saved[song.title] = {
-    ...options(),
+    ...settings,
+    mixVersion: 3,
     rangeStart: $("rangeStart").value,
     rangeEnd: $("rangeEnd").value,
   };
@@ -85,7 +106,7 @@ function selected(id) {
 }
 function updateList() {
   filtered = sortSongs(
-    filterSongs(songs, {
+    filterSongs(songs.filter(s => !$("melodyOnly").checked || melodyFor(s)), {
       query: $("search").value,
       difficulties: selected("difficulty"),
       feels: selected("feelFilter"),
@@ -134,6 +155,7 @@ function renderRows() {
       badge,
       `　${FEELS[s.feel] || "摇摆"} · ${s.bpm} BPM · ${s.key || "未标调"}`,
     );
+    const melodyBadge = document.createElement("span"); melodyBadge.className = melodyFor(s) ? "badge" : "badge no-melody"; melodyBadge.textContent = melodyFor(s) ? "有主旋律" : "无主旋律"; meta.append(" ", melodyBadge);
     main.append(name, english, meta);
     const star = document.createElement("button");
     star.className = "row-star";
@@ -182,6 +204,7 @@ function selectSong(s) {
   $("rangeEnd").value = old.rangeEnd || s.barCount;
   setBpm(old.bpm || s.bpm);
   $("favorite").textContent = favorites.includes(s.title) ? "★" : "☆";
+  $("saxNotice").textContent = melodyFor(s) ? "主旋律 · 萨克斯" : "即兴萨克斯 · 非原曲旋律";
   renderScore();
   renderRows();
 }
@@ -203,7 +226,8 @@ function renderScore() {
     label.textContent = `${bar.section || "A"}${bar.sectionPass > 1 ? ` (第${bar.sectionPass}遍)` : ""}　${i + 1}`;
     const text = document.createElement("strong");
     text.textContent = chordText(bar);
-    el.append(label, text);
+    const partLabel = document.createElement("small"); partLabel.className = "sax-part"; partLabel.textContent = melodyFor(song) ? "主旋律" : "即兴";
+    el.append(label, text, partLabel);
     el.onclick = () => {
       if (rangeSelection === 0) {
         startBar = i; $("rangeStart").value = i + 1; $("rangeEnd").value = song.barCount;
@@ -253,6 +277,18 @@ async function start() {
     showError(`无法播放：${e.message} 请先运行初始化（npm run setup）。`);
   }
 }
+$("importMelody").onclick = () => $("melodyFile").click();
+$("melodyFile").onchange = async () => {
+  const file = $("melodyFile").files[0]; if (!file || !song) return;
+  try {
+    const pickup = Number(prompt("弱起拍数（0 表示无弱起）", "0"));
+    const transpose = Number(prompt("导入时移调半音", "0"));
+    if (!Number.isFinite(pickup) || pickup < 0 || !Number.isFinite(transpose)) throw Error("参数无效");
+    const melody = /\.midi?$/i.test(file.name) ? parseMidi(await file.arrayBuffer(), song.beats, pickup, transpose) : parseMusicXml(await file.text(), song.beats, pickup, transpose);
+    if (confirm(`预览：${file.name}，${melody.notes.length} 个音符，弱起 ${pickup} 拍。\n前 12 音（小节:拍 / MIDI）：${melody.notes.slice(0,12).map(n => `${n.bar+1}:${n.beat} / ${n.note}`).join("、")}\n保存到本机？`)) { imported[normalizeTitle(song.title)] = melody; persist("importedMelodies", imported); selectSong(song); updateList(); }
+  } catch(e) { showError(`导入失败：${e.message}`); } finally { $("melodyFile").value = ""; }
+};
+$("deleteMelody").onclick = () => { if (!song) return; delete imported[normalizeTitle(song.title)]; persist("importedMelodies", imported); selectSong(song); updateList(); };
 $("exportWav").onclick = async () => { if (!song) return; const button = $("exportWav"); button.disabled = true; button.textContent = "正在导出…"; try { const bytes = await exportWav(song, options()); if (window.desktop) await window.desktop.saveWav(song.chineseTitle || song.title, bytes); else { const url = URL.createObjectURL(new Blob([bytes], {type:"audio/wav"})); const a = document.createElement("a"); a.href=url; a.download=`${song.chineseTitle || song.title}.wav`; a.click(); setTimeout(()=>URL.revokeObjectURL(url),10000); } } catch(e) { showError(`导出失败：${e.message}`); } finally { button.disabled=false; button.textContent="导出这首伴奏为 WAV"; } };
 $("play").onclick = async () => {
   if (engine.playing) {
@@ -303,6 +339,7 @@ $("filterToggle").onclick = () => {
 };
 for (const id of [
   "search",
+  "melodyOnly",
   "difficulty",
   "feelFilter",
   "speedFilter",
@@ -325,12 +362,14 @@ for (const id of settingsIds)
   });
 $("onlyBass").onclick = () => {
   $("piano").value = 0;
-  $("bass").value = 1;
+  $("saxEnabled").checked = false;
+  $("bass").value = DEFAULT_BASS;
   engine.mix(options());
   save();
 };
 $("onlyPiano").onclick = () => {
   $("piano").value = 0.7;
+  $("saxEnabled").checked = false;
   $("bass").value = 0;
   engine.mix(options());
   save();
@@ -377,7 +416,12 @@ function animate() {
       $("part").textContent = "准备 · 数拍";
     } else if (p.bar) {
       const b = p.bar;
-      $("part").textContent = b.part === "solo" ? "你独奏" : "乐队";
+      $("part").textContent = b.head ? (melodyFor(song) ? "主旋律 · 萨克斯" : "即兴") : b.part === "solo" ? "你独奏" : "独奏";
+      $("saxNotice").textContent = b.head ? (melodyFor(song) ? "主旋律 · 萨克斯" : "即兴萨克斯 · 非原曲旋律") : "独奏";
+      document.querySelectorAll(".sax-part").forEach((el, i) => {
+        const planned = engine.queue.find(x => x.chorus === ((b.chorus - 1) % (Number(engine.options.choruses) || 8)) + 1 && x.songIndex === i);
+        el.textContent = b.head ? (melodyFor(song) ? "主旋律" : "即兴") : planned?.part === "solo" ? "你独奏" : "独奏";
+      });
       document
         .querySelector(".now")
         .classList.toggle("solo", b.part === "solo");
@@ -417,6 +461,7 @@ function animate() {
 }
 requestAnimationFrame(animate);
 try {
+  try { const response = await fetch("data/melodies.json"); if (response.ok) melodies = await response.json(); } catch {}
   const response = await fetch("data/library.json");
   if (!response.ok) throw Error();
   songs = await response.json();

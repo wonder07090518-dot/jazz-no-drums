@@ -26,7 +26,7 @@
             placeholder="搜索曲名、译名或作曲家"
             aria-label="搜索曲库"
           />
-          <div class="filter-bar"><label><input id="famous" type="checkbox" />名曲</label><button id="filterToggle" aria-expanded="false" aria-controls="filterPanel">筛选 ▾</button></div><div id="filterPanel" hidden><div id="difficultyTags" class="tags"></div><div id="feelTags" class="tags"></div><button id="resetFilters">重置筛选</button><div class="filters">
+          <div class="filter-bar"><label><input id="famous" type="checkbox" />名曲</label><label><input id="melodyOnly" type="checkbox" />只看有主旋律</label><button id="filterToggle" aria-expanded="false" aria-controls="filterPanel">筛选 ▾</button></div><div id="filterPanel" hidden><div id="difficultyTags" class="tags"></div><div id="feelTags" class="tags"></div><button id="resetFilters">重置筛选</button><div class="filters">
             <select id="difficulty" multiple aria-label="难度" hidden>
               <option value="入门">入门</option>
               <option value="中级">中级</option>
@@ -94,7 +94,7 @@
               <div id="nextChord">点击小节可从这里开始</div>
             </div>
             <div class="countbox">
-              <div id="counter">第 1 遍 / 共 8 遍</div>
+              <div id="saxNotice"></div><div id="counter">第 1 遍 / 共 8 遍</div>
               <div id="barCounter">第 1 小节</div>
               <div id="dots"></div>
             </div>
@@ -123,7 +123,7 @@
           ><button data-step="1">+1</button><button data-step="5">+5</button
           ><button id="resetBpm">恢复</button>
         </div>
-        <button id="exportWav">导出这首伴奏为 WAV</button><button id="settingsToggle">练习设置 ▴</button>
+        <button id="importMelody">导入主旋律（MIDI/MusicXML）</button><button id="deleteMelody">删除导入旋律</button><input id="melodyFile" type="file" accept=".mid,.midi,.xml,.musicxml" hidden /><button id="exportWav">导出这首伴奏为 WAV</button><button id="settingsToggle">练习设置 ▴</button>
       </div>
       <div id="settingsBackdrop" class="settings-backdrop" hidden></div><div id="settings" class="settings" role="dialog" aria-label="练习设置" aria-modal="true" hidden><div class="settings-heading"><h2>练习设置</h2><button id="settingsClose" aria-label="关闭练习设置">✕</button></div>
         <div>
@@ -263,7 +263,7 @@
               <option value="32">立式贝斯</option>
               <option value="33">指弹电贝斯</option>
             </select></label
-          ><button id="onlyBass">只要贝斯</button
+          ><label>萨克斯音量 <input id="sax" type="range" min="0" max="1" step="0.01" value="0.85" /></label><label><input id="saxEnabled" type="checkbox" checked />萨克斯</label><label>每隔几遍再吹一次主旋律 <input id="headEvery" type="number" min="0" max="99" value="0" /></label><label>独奏遍里萨克斯 <select id="soloSax"><option value="silent">不吹</option><option value="improv">轻声即兴</option></select></label><label>无主旋律时 <select id="noMelody"><option value="improv">即兴萨克斯（算法生成，不是原曲旋律）</option><option value="silent">不吹</option></select></label><button id="onlyBass">只要贝斯</button
           ><button id="onlyPiano">只要钢琴</button>
         </div>
         <div>

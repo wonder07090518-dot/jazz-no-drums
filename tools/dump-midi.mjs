@@ -1,5 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
+import { melodyEvents } from "../src/generators/sax.js";
+import { normalizeTitle } from "./lib/align.mjs";
 import { generate } from "../src/generators/index.js";
 import { expand } from "../src/arrangement/expand.js";
 
@@ -11,7 +13,9 @@ const song = songs.find((s) => s.title.toLowerCase() === title.toLowerCase());
 if (!song) throw new Error(`找不到曲目：${title}`);
 const bpm = Number(requestedBpm) || song.bpm || 120;
 const bars = expand({ ...song, bpm }, { choruses: 2 });
-const events = generate(bars, style, 50, 42);
+const melodies = JSON.parse(fs.readFileSync("data/melodies.json", "utf8"));
+const melody = melodies[normalizeTitle(song.title)];
+const events = [...generate(bars, style, 50, 42), ...melodyEvents(melody, bars, {style, swing:50, seed:42})];
 const ppq = 480;
 const variable = (n) => {
   const bytes = [n & 127];
@@ -26,6 +30,7 @@ const messages = [
   },
   { tick: 0, data: [0xc0, 0] },
   { tick: 0, data: [0xc1, 32] },
+  { tick: 0, data: [0xc2, 66] },
 ];
 for (const e of events) {
   messages.push({

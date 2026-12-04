@@ -6,3 +6,6 @@ data/library.json
 data/build-report.json
 assets/icon.icns
 assets/icon.iconset/
+
+data/melodies.json
+data/melody-report.json
