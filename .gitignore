@@ -4,3 +4,5 @@ assets/*.sf2
 data/upstream/
 data/library.json
 data/build-report.json
+assets/icon.icns
+assets/icon.iconset/

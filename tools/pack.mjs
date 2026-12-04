@@ -43,7 +43,7 @@ const args = [
   "--ignore=^/data/upstream",
   "--ignore=^/\\.git",
 ];
-if (icon && existsSync(icon)) args.push(`--icon=${icon}`);
+if (icon && existsSync(icon)) args.push(`--icon=${icon.replace(/\.icns$/, "")}`);
 const result = spawnSync(
   process.platform === "win32" ? "npx.cmd" : "npx",
   ["electron-packager", ...args],
