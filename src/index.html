@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <base href="/" />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link rel="icon" href="/assets/icon.png" />
+    <title>无鼓爵士伴奏</title>
+    <link rel="stylesheet" href="/src/css/style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="brand">
+        <span class="logo">♪</span>
+        <div><strong>无鼓爵士伴奏</strong><small>给鼓手的练习搭档</small></div>
+      </div>
+      <button id="help">帮助与快捷键</button>
+    </header>
+    <div id="error" class="error" hidden></div>
+    <main>
+      <aside>
+        <div class="aside-head">
+          <h2>曲库 <span id="count"></span></h2>
+          <input
+            id="search"
+            placeholder="搜索曲名、译名或作曲家"
+            aria-label="搜索曲库"
+          />
+          <div class="filter-bar"><label><input id="famous" type="checkbox" />名曲</label><button id="filterToggle" aria-expanded="false" aria-controls="filterPanel">筛选 ▾</button></div><div id="filterPanel" hidden><div id="difficultyTags" class="tags"></div><div id="feelTags" class="tags"></div><button id="resetFilters">重置筛选</button><div class="filters">
+            <select id="difficulty" multiple aria-label="难度" hidden>
+              <option value="入门">入门</option>
+              <option value="中级">中级</option>
+              <option value="进阶">进阶</option></select
+            ><select id="feelFilter" multiple aria-label="律动" hidden></select
+            ><select id="speedFilter">
+              <option value="">全部速度</option>
+              <option value="slow">慢 · 80 以下</option>
+              <option value="medium">中 · 80–139</option>
+              <option value="fast">快 · 140–200</option>
+              <option value="veryfast">极快 · 200 以上</option></select
+            ><select id="meter">
+              <option value="">全部拍号</option>
+              <option>4/4</option>
+              <option>3/4</option>
+              <option value="other">其他拍号</option></select
+            ><select id="keyFilter">
+              <option value="">全部调性</option></select
+            ><select id="sort">
+              <option value="famous">名曲优先</option>
+              <option value="name">按名称</option>
+              <option value="difficulty">按难度</option>
+              <option value="bpm">按速度</option>
+              <option value="bars">按小节数</option>
+            </select>
+          </div>
+          <div class="checks">
+            <label><input id="favoriteOnly" type="checkbox" />收藏</label
+            ><label><input id="recentOnly" type="checkbox" />最近练过</label>
+          </div></div>
+        </div>
+        <div id="list" class="list">
+          <div id="listSpace"><div id="listRows"></div></div>
+        </div>
+      </aside>
+      <section class="workspace">
+        <div id="welcome" class="empty">选择一首歌，开始练习。</div>
+        <div id="songView" hidden>
+          <div class="song-header">
+            <div>
+              <div class="eyebrow">现在练习</div>
+              <h1 id="title"></h1>
+              <p id="subtitle"></p>
+            </div>
+            <button id="favorite" class="star" title="收藏">☆</button>
+          </div>
+          <div class="feelbar">
+            <span id="feelTip"></span
+            ><select id="style">
+              <option value="auto">自动律动</option>
+              <option value="swing">摇摆四拍</option>
+              <option value="twoFeel">两拍感</option>
+              <option value="bossa">波萨诺瓦</option>
+              <option value="samba">桑巴</option>
+              <option value="latin">拉丁</option>
+              <option value="ballad">抒情</option>
+              <option value="waltz">华尔兹</option>
+              <option value="even8">平八分</option>
+            </select>
+          </div>
+          <div class="now">
+            <div>
+              <div class="eyebrow" id="part">乐队</div>
+              <div id="currentChord">准备好了</div>
+              <div id="nextChord">点击小节可从这里开始</div>
+            </div>
+            <div class="countbox">
+              <div id="counter">第 1 遍 / 共 8 遍</div>
+              <div id="barCounter">第 1 小节</div>
+              <div id="dots"></div>
+            </div>
+          </div>
+          <div class="score-heading">
+            <h2>和弦谱</h2>
+            <span id="sectionCountdown"></span><span id="rangeHint">点击小节选择循环起点，再点终点；再点取消</span>
+          </div>
+          <div id="score" class="score"></div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="transport">
+        <button id="play" class="primary">▶ 播放</button
+        ><button id="stop">■ 停止</button><button id="restart">回到开头</button>
+        <div class="tempo">
+          <label>速度 <strong id="bpmDisplay">120</strong> BPM</label
+          ><input id="bpm" type="range" min="30" max="320" value="120" /><input
+            id="bpmNumber"
+            type="number"
+            min="30"
+            max="320"
+            value="120"
+          /><button data-step="-5">−5</button><button data-step="-1">−1</button
+          ><button data-step="1">+1</button><button data-step="5">+5</button
+          ><button id="resetBpm">恢复</button>
+        </div>
+        <button id="exportWav">导出这首伴奏为 WAV</button><button id="settingsToggle">练习设置 ▴</button>
+      </div>
+      <div id="settingsBackdrop" class="settings-backdrop" hidden></div><div id="settings" class="settings" role="dialog" aria-label="练习设置" aria-modal="true" hidden><div class="settings-heading"><h2>练习设置</h2><button id="settingsClose" aria-label="关闭练习设置">✕</button></div>
+        <div>
+          <h3>循环与前奏</h3>
+          <label
+            >遍数
+            <input
+              id="choruses"
+              type="number"
+              min="1"
+              max="99"
+              value="8" /></label
+          ><label><input id="infinite" type="checkbox" />无限循环</label
+          ><label
+            >循环起点
+            <input id="rangeStart" type="number" min="1" value="1" /></label
+          ><label
+            >循环终点
+            <input id="rangeEnd" type="number" min="1" value="999" /></label
+          ><label
+            >前奏
+            <select id="intro">
+              <option value="count">数 4 拍</option>
+              <option value="none">无</option>
+              <option value="two">数 2 小节</option>
+              <option value="piano">钢琴前奏</option>
+            </select></label
+          ><label
+            >每遍加速
+            <input id="speedStep" type="number" min="0" max="30" value="0" />
+            BPM</label
+          ><label
+            >目标速度
+            <input
+              id="speedTarget"
+              type="number"
+              min="30"
+              max="320"
+              value="180"
+          /></label>
+        </div>
+        <div>
+          <h3>独奏与对奏</h3><label><input id="soloCue" type="checkbox" />留空前一拍钢琴提示</label>
+          <label
+            >模式
+            <select id="mode">
+              <option value="normal">正常全程伴奏</option>
+              <option value="solo">每隔几遍独奏</option>
+              <option value="trading4">对奏 4 小节</option>
+              <option value="trading8">对奏 8 小节</option>
+              <option value="trading2">对奏 2 小节</option>
+              <option value="custom">自定义对奏</option>
+            </select></label
+          ><label
+            >独奏间隔（遍）
+            <input id="soloEvery" type="number" min="2" value="2" /></label
+          ><label
+            >乐队小节
+            <input id="bandBars" type="number" min="1" value="4" /></label
+          ><label
+            >独奏小节
+            <input id="soloBars" type="number" min="1" value="4" /></label
+          ><label
+            >谁先开始
+            <select id="first">
+              <option value="band">乐队先</option>
+              <option value="solo">你先</option>
+            </select></label
+          ><label
+            >留空时
+            <select id="soloHint">
+              <option value="silent">完全静音</option>
+              <option value="piano">轻声钢琴提示</option>
+              <option value="bass">只保留贝斯</option>
+            </select></label
+          >
+        </div>
+        <div>
+          <h3>声音与节拍</h3>
+          <label
+            >节拍器
+            <select id="metronome">
+              <option value="off">关闭</option>
+              <option value="all">每拍</option>
+              <option value="back">2、4 拍</option>
+              <option value="first">第 1 拍</option>
+            </select></label
+          ><label
+            >咔哒音量
+            <input
+              id="metroVolume"
+              type="range"
+              min="0"
+              max="0.5"
+              step="0.01"
+              value="0.18" /></label
+          ><label
+            >钢琴
+            <input
+              id="piano"
+              type="range"
+              min="0"
+              max="1"
+              step="0.01"
+              value="0.7" /></label
+          ><label
+            >贝斯
+            <input
+              id="bass"
+              type="range"
+              min="0"
+              max="1"
+              step="0.01"
+              value="1" /></label
+          ><label
+            >总音量
+            <input
+              id="master"
+              type="range"
+              min="0"
+              max="1"
+              step="0.01"
+              value="0.8" /></label
+          ><label
+            >钢琴声像
+            <input id="pan" type="range" min="0" max="127" value="64" /></label
+          ><label
+            >钢琴音色
+            <select id="pianoProgram">
+              <option value="0">大钢琴</option>
+              <option value="4">电钢琴</option>
+              <option value="1">明亮钢琴</option>
+            </select></label
+          ><label
+            >贝斯音色
+            <select id="bassProgram">
+              <option value="32">立式贝斯</option>
+              <option value="33">指弹电贝斯</option>
+            </select></label
+          ><button id="onlyBass">只要贝斯</button
+          ><button id="onlyPiano">只要钢琴</button>
+        </div>
+        <div>
+          <h3>演奏</h3>
+          <label
+            >移调（半音）
+            <input
+              id="transpose"
+              type="number"
+              min="-6"
+              max="6"
+              value="0" /></label
+          ><label
+            >摇摆程度
+            <input
+              id="swing"
+              type="range"
+              min="0"
+              max="100"
+              value="50" /></label
+          ><span>直八分 ← → 重摇摆</span
+          ><label><input id="notation" type="checkbox" />使用 ♭ 和弦写法</label>
+        </div>
+      </div>
+    </footer>
+    <dialog id="guide">
+      <h2>欢迎来到无鼓爵士伴奏</h2>
+      <p>① 在左侧搜索并选择一首曲子。</p>
+      <p>② 点击播放，跟着钢琴和贝斯练习。</p>
+      <p>③ 打开练习设置，可以调速度、循环和独奏空白。</p>
+      <button id="closeGuide" class="primary">开始练习</button>
+    </dialog>
+    <dialog id="helpDialog">
+      <h2>帮助与快捷键</h2>
+      <p>空格：播放或暂停　← / →：上一首 / 下一首</p>
+      <p>↑ / ↓：速度加减 1；按住 Shift 加减 5</p>
+      <p>M：节拍器　L：无限循环　F：收藏</p>
+      <p>点击和弦小节选择循环起点和终点，再点取消。</p>
+      <button id="closeHelp">关闭</button>
+    </dialog>
+    <script type="importmap">
+      {
+        "imports": {
+          "spessasynth_core": "/node_modules/spessasynth_core/dist/index.js",
+          "fflate": "/node_modules/fflate/esm/browser.js",
+          "stb-vorbis": "/node_modules/stb-vorbis/dist/index.js"
+        }
+      }
+    </script>
+    <script type="module" src="/src/ui/app.js"></script>
+  </body>
+</html>

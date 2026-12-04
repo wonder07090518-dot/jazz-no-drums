@@ -1,0 +1,3658 @@
+[
+  {
+    "title": "When The Saints Go Marching In",
+    "composer": "",
+    "key": "C",
+    "timeSignature": "4/4",
+    "beats": 4,
+    "sections": [
+      {
+        "label": "A",
+        "main": [
+          [
+            {
+              "symbol": "C",
+              "root": 0,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "",
+              "intervals": [
+                0,
+                4,
+                7
+              ],
+              "pitchClasses": [
+                0,
+                4,
+                7
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "C",
+              "root": 0,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "",
+              "intervals": [
+                0,
+                4,
+                7
+              ],
+              "pitchClasses": [
+                0,
+                4,
+                7
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "C",
+              "root": 0,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "",
+              "intervals": [
+                0,
+                4,
+                7
+              ],
+              "pitchClasses": [
+                0,
+                4,
+                7
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "C",
+              "root": 0,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "",
+              "intervals": [
+                0,
+                4,
+                7
+              ],
+              "pitchClasses": [
+                0,
+                4,
+                7
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "C",
+              "root": 0,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "",
+              "intervals": [
+                0,
+                4,
+                7
+              ],
+              "pitchClasses": [
+                0,
+                4,
+                7
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "C",
+              "root": 0,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "",
+              "intervals": [
+                0,
+                4,
+                7
+              ],
+              "pitchClasses": [
+                0,
+                4,
+                7
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "G7",
+              "root": 7,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "7",
+              "intervals": [
+                0,
+                4,
+                7,
+                10
+              ],
+              "pitchClasses": [
+                7,
+                11,
+                2,
+                5
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "G7",
+              "root": 7,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "7",
+              "intervals": [
+                0,
+                4,
+                7,
+                10
+              ],
+              "pitchClasses": [
+                7,
+                11,
+                2,
+                5
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "C",
+              "root": 0,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "",
+              "intervals": [
+                0,
+                4,
+                7
+              ],
+              "pitchClasses": [
+                0,
+                4,
+                7
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "C",
+              "root": 0,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "",
+              "intervals": [
+                0,
+                4,
+                7
+              ],
+              "pitchClasses": [
+                0,
+                4,
+                7
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "C",
+              "root": 0,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "",
+              "intervals": [
+                0,
+                4,
+                7
+              ],
+              "pitchClasses": [
+                0,
+                4,
+                7
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "C",
+              "root": 0,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "",
+              "intervals": [
+                0,
+                4,
+                7
+              ],
+              "pitchClasses": [
+                0,
+                4,
+                7
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "C",
+              "root": 0,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "",
+              "intervals": [
+                0,
+                4,
+                7
+              ],
+              "pitchClasses": [
+                0,
+                4,
+                7
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "G7",
+              "root": 7,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "7",
+              "intervals": [
+                0,
+                4,
+                7,
+                10
+              ],
+              "pitchClasses": [
+                7,
+                11,
+                2,
+                5
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "C",
+              "root": 0,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "",
+              "intervals": [
+                0,
+                4,
+                7
+              ],
+              "pitchClasses": [
+                0,
+                4,
+                7
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "C",
+              "root": 0,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "",
+              "intervals": [
+                0,
+                4,
+                7
+              ],
+              "pitchClasses": [
+                0,
+                4,
+                7
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ]
+        ],
+        "endings": []
+      }
+    ],
+    "barCount": 16,
+    "feel": "swing",
+    "feelLabel": "摇摆（中速）",
+    "bpm": 130,
+    "famous": false,
+    "chineseTitle": "圣徒行进时",
+    "difficulty": {
+      "score": 20,
+      "level": "入门"
+    }
+  },
+  {
+    "title": "Jingle Bells",
+    "composer": "",
+    "key": "C",
+    "timeSignature": "4/4",
+    "beats": 4,
+    "sections": [
+      {
+        "label": "A",
+        "main": [
+          [
+            {
+              "symbol": "C",
+              "root": 0,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "",
+              "intervals": [
+                0,
+                4,
+                7
+              ],
+              "pitchClasses": [
+                0,
+                4,
+                7
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "C",
+              "root": 0,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "",
+              "intervals": [
+                0,
+                4,
+                7
+              ],
+              "pitchClasses": [
+                0,
+                4,
+                7
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "C",
+              "root": 0,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "",
+              "intervals": [
+                0,
+                4,
+                7
+              ],
+              "pitchClasses": [
+                0,
+                4,
+                7
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "C",
+              "root": 0,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "",
+              "intervals": [
+                0,
+                4,
+                7
+              ],
+              "pitchClasses": [
+                0,
+                4,
+                7
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "C",
+              "root": 0,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "",
+              "intervals": [
+                0,
+                4,
+                7
+              ],
+              "pitchClasses": [
+                0,
+                4,
+                7
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "C",
+              "root": 0,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "",
+              "intervals": [
+                0,
+                4,
+                7
+              ],
+              "pitchClasses": [
+                0,
+                4,
+                7
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "C",
+              "root": 0,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "",
+              "intervals": [
+                0,
+                4,
+                7
+              ],
+              "pitchClasses": [
+                0,
+                4,
+                7
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "C",
+              "root": 0,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "",
+              "intervals": [
+                0,
+                4,
+                7
+              ],
+              "pitchClasses": [
+                0,
+                4,
+                7
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "C",
+              "root": 0,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "",
+              "intervals": [
+                0,
+                4,
+                7
+              ],
+              "pitchClasses": [
+                0,
+                4,
+                7
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "F",
+              "root": 5,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "",
+              "intervals": [
+                0,
+                4,
+                7
+              ],
+              "pitchClasses": [
+                5,
+                9,
+                0
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "C",
+              "root": 0,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "",
+              "intervals": [
+                0,
+                4,
+                7
+              ],
+              "pitchClasses": [
+                0,
+                4,
+                7
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "G7",
+              "root": 7,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "7",
+              "intervals": [
+                0,
+                4,
+                7,
+                10
+              ],
+              "pitchClasses": [
+                7,
+                11,
+                2,
+                5
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "C",
+              "root": 0,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "",
+              "intervals": [
+                0,
+                4,
+                7
+              ],
+              "pitchClasses": [
+                0,
+                4,
+                7
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "F",
+              "root": 5,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "",
+              "intervals": [
+                0,
+                4,
+                7
+              ],
+              "pitchClasses": [
+                5,
+                9,
+                0
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "C",
+              "root": 0,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "",
+              "intervals": [
+                0,
+                4,
+                7
+              ],
+              "pitchClasses": [
+                0,
+                4,
+                7
+              ],
+              "start": 0,
+              "duration": 0.5
+            },
+            {
+              "symbol": "G7",
+              "root": 7,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "7",
+              "intervals": [
+                0,
+                4,
+                7,
+                10
+              ],
+              "pitchClasses": [
+                7,
+                11,
+                2,
+                5
+              ],
+              "start": 0.5,
+              "duration": 0.5
+            }
+          ],
+          [
+            {
+              "symbol": "C",
+              "root": 0,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "",
+              "intervals": [
+                0,
+                4,
+                7
+              ],
+              "pitchClasses": [
+                0,
+                4,
+                7
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ]
+        ],
+        "endings": []
+      }
+    ],
+    "barCount": 16,
+    "feel": "swing",
+    "feelLabel": "摇摆（中速）",
+    "bpm": 130,
+    "famous": false,
+    "chineseTitle": "铃儿响叮当",
+    "difficulty": {
+      "score": 21,
+      "level": "入门"
+    }
+  },
+  {
+    "title": "Saint James Infirmary",
+    "composer": "",
+    "key": "Am",
+    "timeSignature": "4/4",
+    "beats": 4,
+    "sections": [
+      {
+        "label": "A",
+        "main": [
+          [
+            {
+              "symbol": "Am",
+              "root": 9,
+              "bass": null,
+              "quality": "minor",
+              "suffix": "m",
+              "intervals": [
+                0,
+                3,
+                7
+              ],
+              "pitchClasses": [
+                9,
+                0,
+                4
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "Am",
+              "root": 9,
+              "bass": null,
+              "quality": "minor",
+              "suffix": "m",
+              "intervals": [
+                0,
+                3,
+                7
+              ],
+              "pitchClasses": [
+                9,
+                0,
+                4
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "E7",
+              "root": 4,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "7",
+              "intervals": [
+                0,
+                4,
+                7,
+                10
+              ],
+              "pitchClasses": [
+                4,
+                8,
+                11,
+                2
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "E7",
+              "root": 4,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "7",
+              "intervals": [
+                0,
+                4,
+                7,
+                10
+              ],
+              "pitchClasses": [
+                4,
+                8,
+                11,
+                2
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "Am",
+              "root": 9,
+              "bass": null,
+              "quality": "minor",
+              "suffix": "m",
+              "intervals": [
+                0,
+                3,
+                7
+              ],
+              "pitchClasses": [
+                9,
+                0,
+                4
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "Am",
+              "root": 9,
+              "bass": null,
+              "quality": "minor",
+              "suffix": "m",
+              "intervals": [
+                0,
+                3,
+                7
+              ],
+              "pitchClasses": [
+                9,
+                0,
+                4
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "E7",
+              "root": 4,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "7",
+              "intervals": [
+                0,
+                4,
+                7,
+                10
+              ],
+              "pitchClasses": [
+                4,
+                8,
+                11,
+                2
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "Am",
+              "root": 9,
+              "bass": null,
+              "quality": "minor",
+              "suffix": "m",
+              "intervals": [
+                0,
+                3,
+                7
+              ],
+              "pitchClasses": [
+                9,
+                0,
+                4
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ]
+        ],
+        "endings": []
+      }
+    ],
+    "barCount": 8,
+    "feel": "swing",
+    "feelLabel": "摇摆（中速）",
+    "bpm": 130,
+    "famous": false,
+    "chineseTitle": "圣詹姆斯医院",
+    "difficulty": {
+      "score": 27,
+      "level": "入门"
+    }
+  },
+  {
+    "title": "Bill Bailey, Won’t You Please Come Home",
+    "composer": "",
+    "key": "C",
+    "timeSignature": "4/4",
+    "beats": 4,
+    "sections": [
+      {
+        "label": "A",
+        "main": [
+          [
+            {
+              "symbol": "C",
+              "root": 0,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "",
+              "intervals": [
+                0,
+                4,
+                7
+              ],
+              "pitchClasses": [
+                0,
+                4,
+                7
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "C7",
+              "root": 0,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "7",
+              "intervals": [
+                0,
+                4,
+                7,
+                10
+              ],
+              "pitchClasses": [
+                0,
+                4,
+                7,
+                10
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "F",
+              "root": 5,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "",
+              "intervals": [
+                0,
+                4,
+                7
+              ],
+              "pitchClasses": [
+                5,
+                9,
+                0
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "F",
+              "root": 5,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "",
+              "intervals": [
+                0,
+                4,
+                7
+              ],
+              "pitchClasses": [
+                5,
+                9,
+                0
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "C",
+              "root": 0,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "",
+              "intervals": [
+                0,
+                4,
+                7
+              ],
+              "pitchClasses": [
+                0,
+                4,
+                7
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "A7",
+              "root": 9,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "7",
+              "intervals": [
+                0,
+                4,
+                7,
+                10
+              ],
+              "pitchClasses": [
+                9,
+                1,
+                4,
+                7
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "D7",
+              "root": 2,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "7",
+              "intervals": [
+                0,
+                4,
+                7,
+                10
+              ],
+              "pitchClasses": [
+                2,
+                6,
+                9,
+                0
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "G7",
+              "root": 7,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "7",
+              "intervals": [
+                0,
+                4,
+                7,
+                10
+              ],
+              "pitchClasses": [
+                7,
+                11,
+                2,
+                5
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "C",
+              "root": 0,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "",
+              "intervals": [
+                0,
+                4,
+                7
+              ],
+              "pitchClasses": [
+                0,
+                4,
+                7
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "C7",
+              "root": 0,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "7",
+              "intervals": [
+                0,
+                4,
+                7,
+                10
+              ],
+              "pitchClasses": [
+                0,
+                4,
+                7,
+                10
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "F",
+              "root": 5,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "",
+              "intervals": [
+                0,
+                4,
+                7
+              ],
+              "pitchClasses": [
+                5,
+                9,
+                0
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "Fm",
+              "root": 5,
+              "bass": null,
+              "quality": "minor",
+              "suffix": "m",
+              "intervals": [
+                0,
+                3,
+                7
+              ],
+              "pitchClasses": [
+                5,
+                8,
+                0
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "C",
+              "root": 0,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "",
+              "intervals": [
+                0,
+                4,
+                7
+              ],
+              "pitchClasses": [
+                0,
+                4,
+                7
+              ],
+              "start": 0,
+              "duration": 0.5
+            },
+            {
+              "symbol": "A7",
+              "root": 9,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "7",
+              "intervals": [
+                0,
+                4,
+                7,
+                10
+              ],
+              "pitchClasses": [
+                9,
+                1,
+                4,
+                7
+              ],
+              "start": 0.5,
+              "duration": 0.5
+            }
+          ],
+          [
+            {
+              "symbol": "D7",
+              "root": 2,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "7",
+              "intervals": [
+                0,
+                4,
+                7,
+                10
+              ],
+              "pitchClasses": [
+                2,
+                6,
+                9,
+                0
+              ],
+              "start": 0,
+              "duration": 0.5
+            },
+            {
+              "symbol": "G7",
+              "root": 7,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "7",
+              "intervals": [
+                0,
+                4,
+                7,
+                10
+              ],
+              "pitchClasses": [
+                7,
+                11,
+                2,
+                5
+              ],
+              "start": 0.5,
+              "duration": 0.5
+            }
+          ],
+          [
+            {
+              "symbol": "C",
+              "root": 0,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "",
+              "intervals": [
+                0,
+                4,
+                7
+              ],
+              "pitchClasses": [
+                0,
+                4,
+                7
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "C",
+              "root": 0,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "",
+              "intervals": [
+                0,
+                4,
+                7
+              ],
+              "pitchClasses": [
+                0,
+                4,
+                7
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ]
+        ],
+        "endings": []
+      }
+    ],
+    "barCount": 16,
+    "feel": "swing",
+    "feelLabel": "摇摆（中速）",
+    "bpm": 130,
+    "famous": false,
+    "chineseTitle": "比尔·贝利，请回家",
+    "difficulty": {
+      "score": 22,
+      "level": "入门"
+    }
+  },
+  {
+    "title": "After You’ve Gone",
+    "composer": "",
+    "key": "C",
+    "timeSignature": "4/4",
+    "beats": 4,
+    "sections": [
+      {
+        "label": "A",
+        "main": [
+          [
+            {
+              "symbol": "C",
+              "root": 0,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "",
+              "intervals": [
+                0,
+                4,
+                7
+              ],
+              "pitchClasses": [
+                0,
+                4,
+                7
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "C",
+              "root": 0,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "",
+              "intervals": [
+                0,
+                4,
+                7
+              ],
+              "pitchClasses": [
+                0,
+                4,
+                7
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "E7",
+              "root": 4,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "7",
+              "intervals": [
+                0,
+                4,
+                7,
+                10
+              ],
+              "pitchClasses": [
+                4,
+                8,
+                11,
+                2
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "E7",
+              "root": 4,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "7",
+              "intervals": [
+                0,
+                4,
+                7,
+                10
+              ],
+              "pitchClasses": [
+                4,
+                8,
+                11,
+                2
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "A7",
+              "root": 9,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "7",
+              "intervals": [
+                0,
+                4,
+                7,
+                10
+              ],
+              "pitchClasses": [
+                9,
+                1,
+                4,
+                7
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "A7",
+              "root": 9,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "7",
+              "intervals": [
+                0,
+                4,
+                7,
+                10
+              ],
+              "pitchClasses": [
+                9,
+                1,
+                4,
+                7
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "D7",
+              "root": 2,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "7",
+              "intervals": [
+                0,
+                4,
+                7,
+                10
+              ],
+              "pitchClasses": [
+                2,
+                6,
+                9,
+                0
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "G7",
+              "root": 7,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "7",
+              "intervals": [
+                0,
+                4,
+                7,
+                10
+              ],
+              "pitchClasses": [
+                7,
+                11,
+                2,
+                5
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "C",
+              "root": 0,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "",
+              "intervals": [
+                0,
+                4,
+                7
+              ],
+              "pitchClasses": [
+                0,
+                4,
+                7
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "C7",
+              "root": 0,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "7",
+              "intervals": [
+                0,
+                4,
+                7,
+                10
+              ],
+              "pitchClasses": [
+                0,
+                4,
+                7,
+                10
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "F",
+              "root": 5,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "",
+              "intervals": [
+                0,
+                4,
+                7
+              ],
+              "pitchClasses": [
+                5,
+                9,
+                0
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "Fm",
+              "root": 5,
+              "bass": null,
+              "quality": "minor",
+              "suffix": "m",
+              "intervals": [
+                0,
+                3,
+                7
+              ],
+              "pitchClasses": [
+                5,
+                8,
+                0
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "C",
+              "root": 0,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "",
+              "intervals": [
+                0,
+                4,
+                7
+              ],
+              "pitchClasses": [
+                0,
+                4,
+                7
+              ],
+              "start": 0,
+              "duration": 0.5
+            },
+            {
+              "symbol": "A7",
+              "root": 9,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "7",
+              "intervals": [
+                0,
+                4,
+                7,
+                10
+              ],
+              "pitchClasses": [
+                9,
+                1,
+                4,
+                7
+              ],
+              "start": 0.5,
+              "duration": 0.5
+            }
+          ],
+          [
+            {
+              "symbol": "D7",
+              "root": 2,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "7",
+              "intervals": [
+                0,
+                4,
+                7,
+                10
+              ],
+              "pitchClasses": [
+                2,
+                6,
+                9,
+                0
+              ],
+              "start": 0,
+              "duration": 0.5
+            },
+            {
+              "symbol": "G7",
+              "root": 7,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "7",
+              "intervals": [
+                0,
+                4,
+                7,
+                10
+              ],
+              "pitchClasses": [
+                7,
+                11,
+                2,
+                5
+              ],
+              "start": 0.5,
+              "duration": 0.5
+            }
+          ],
+          [
+            {
+              "symbol": "C",
+              "root": 0,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "",
+              "intervals": [
+                0,
+                4,
+                7
+              ],
+              "pitchClasses": [
+                0,
+                4,
+                7
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "C",
+              "root": 0,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "",
+              "intervals": [
+                0,
+                4,
+                7
+              ],
+              "pitchClasses": [
+                0,
+                4,
+                7
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ]
+        ],
+        "endings": []
+      }
+    ],
+    "barCount": 16,
+    "feel": "swing",
+    "feelLabel": "摇摆（中速）",
+    "bpm": 130,
+    "famous": false,
+    "chineseTitle": "你走之后",
+    "difficulty": {
+      "score": 22,
+      "level": "入门"
+    }
+  },
+  {
+    "title": "Sweet Georgia Brown",
+    "composer": "",
+    "key": "F",
+    "timeSignature": "4/4",
+    "beats": 4,
+    "sections": [
+      {
+        "label": "A",
+        "main": [
+          [
+            {
+              "symbol": "D7",
+              "root": 2,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "7",
+              "intervals": [
+                0,
+                4,
+                7,
+                10
+              ],
+              "pitchClasses": [
+                2,
+                6,
+                9,
+                0
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "D7",
+              "root": 2,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "7",
+              "intervals": [
+                0,
+                4,
+                7,
+                10
+              ],
+              "pitchClasses": [
+                2,
+                6,
+                9,
+                0
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "D7",
+              "root": 2,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "7",
+              "intervals": [
+                0,
+                4,
+                7,
+                10
+              ],
+              "pitchClasses": [
+                2,
+                6,
+                9,
+                0
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "D7",
+              "root": 2,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "7",
+              "intervals": [
+                0,
+                4,
+                7,
+                10
+              ],
+              "pitchClasses": [
+                2,
+                6,
+                9,
+                0
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "G7",
+              "root": 7,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "7",
+              "intervals": [
+                0,
+                4,
+                7,
+                10
+              ],
+              "pitchClasses": [
+                7,
+                11,
+                2,
+                5
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "G7",
+              "root": 7,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "7",
+              "intervals": [
+                0,
+                4,
+                7,
+                10
+              ],
+              "pitchClasses": [
+                7,
+                11,
+                2,
+                5
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "G7",
+              "root": 7,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "7",
+              "intervals": [
+                0,
+                4,
+                7,
+                10
+              ],
+              "pitchClasses": [
+                7,
+                11,
+                2,
+                5
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "G7",
+              "root": 7,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "7",
+              "intervals": [
+                0,
+                4,
+                7,
+                10
+              ],
+              "pitchClasses": [
+                7,
+                11,
+                2,
+                5
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "C7",
+              "root": 0,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "7",
+              "intervals": [
+                0,
+                4,
+                7,
+                10
+              ],
+              "pitchClasses": [
+                0,
+                4,
+                7,
+                10
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "C7",
+              "root": 0,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "7",
+              "intervals": [
+                0,
+                4,
+                7,
+                10
+              ],
+              "pitchClasses": [
+                0,
+                4,
+                7,
+                10
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "C7",
+              "root": 0,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "7",
+              "intervals": [
+                0,
+                4,
+                7,
+                10
+              ],
+              "pitchClasses": [
+                0,
+                4,
+                7,
+                10
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "C7",
+              "root": 0,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "7",
+              "intervals": [
+                0,
+                4,
+                7,
+                10
+              ],
+              "pitchClasses": [
+                0,
+                4,
+                7,
+                10
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "F",
+              "root": 5,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "",
+              "intervals": [
+                0,
+                4,
+                7
+              ],
+              "pitchClasses": [
+                5,
+                9,
+                0
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "D7",
+              "root": 2,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "7",
+              "intervals": [
+                0,
+                4,
+                7,
+                10
+              ],
+              "pitchClasses": [
+                2,
+                6,
+                9,
+                0
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "G7",
+              "root": 7,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "7",
+              "intervals": [
+                0,
+                4,
+                7,
+                10
+              ],
+              "pitchClasses": [
+                7,
+                11,
+                2,
+                5
+              ],
+              "start": 0,
+              "duration": 0.5
+            },
+            {
+              "symbol": "C7",
+              "root": 0,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "7",
+              "intervals": [
+                0,
+                4,
+                7,
+                10
+              ],
+              "pitchClasses": [
+                0,
+                4,
+                7,
+                10
+              ],
+              "start": 0.5,
+              "duration": 0.5
+            }
+          ],
+          [
+            {
+              "symbol": "F",
+              "root": 5,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "",
+              "intervals": [
+                0,
+                4,
+                7
+              ],
+              "pitchClasses": [
+                5,
+                9,
+                0
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ]
+        ],
+        "endings": []
+      }
+    ],
+    "barCount": 16,
+    "feel": "swing",
+    "feelLabel": "摇摆（中速）",
+    "bpm": 130,
+    "famous": false,
+    "chineseTitle": "甜蜜的乔治亚·布朗",
+    "difficulty": {
+      "score": 21,
+      "level": "入门"
+    }
+  },
+  {
+    "title": "12 Bar Blues in F",
+    "composer": "",
+    "key": "F",
+    "timeSignature": "4/4",
+    "beats": 4,
+    "sections": [
+      {
+        "label": "A",
+        "main": [
+          [
+            {
+              "symbol": "F7",
+              "root": 5,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "7",
+              "intervals": [
+                0,
+                4,
+                7,
+                10
+              ],
+              "pitchClasses": [
+                5,
+                9,
+                0,
+                3
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "Bb7",
+              "root": 10,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "7",
+              "intervals": [
+                0,
+                4,
+                7,
+                10
+              ],
+              "pitchClasses": [
+                10,
+                2,
+                5,
+                8
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "F7",
+              "root": 5,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "7",
+              "intervals": [
+                0,
+                4,
+                7,
+                10
+              ],
+              "pitchClasses": [
+                5,
+                9,
+                0,
+                3
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "F7",
+              "root": 5,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "7",
+              "intervals": [
+                0,
+                4,
+                7,
+                10
+              ],
+              "pitchClasses": [
+                5,
+                9,
+                0,
+                3
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "Bb7",
+              "root": 10,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "7",
+              "intervals": [
+                0,
+                4,
+                7,
+                10
+              ],
+              "pitchClasses": [
+                10,
+                2,
+                5,
+                8
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "Bb7",
+              "root": 10,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "7",
+              "intervals": [
+                0,
+                4,
+                7,
+                10
+              ],
+              "pitchClasses": [
+                10,
+                2,
+                5,
+                8
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "F7",
+              "root": 5,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "7",
+              "intervals": [
+                0,
+                4,
+                7,
+                10
+              ],
+              "pitchClasses": [
+                5,
+                9,
+                0,
+                3
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "F7",
+              "root": 5,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "7",
+              "intervals": [
+                0,
+                4,
+                7,
+                10
+              ],
+              "pitchClasses": [
+                5,
+                9,
+                0,
+                3
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "C7",
+              "root": 0,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "7",
+              "intervals": [
+                0,
+                4,
+                7,
+                10
+              ],
+              "pitchClasses": [
+                0,
+                4,
+                7,
+                10
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "Bb7",
+              "root": 10,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "7",
+              "intervals": [
+                0,
+                4,
+                7,
+                10
+              ],
+              "pitchClasses": [
+                10,
+                2,
+                5,
+                8
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "F7",
+              "root": 5,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "7",
+              "intervals": [
+                0,
+                4,
+                7,
+                10
+              ],
+              "pitchClasses": [
+                5,
+                9,
+                0,
+                3
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "C7",
+              "root": 0,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "7",
+              "intervals": [
+                0,
+                4,
+                7,
+                10
+              ],
+              "pitchClasses": [
+                0,
+                4,
+                7,
+                10
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ]
+        ],
+        "endings": []
+      }
+    ],
+    "barCount": 12,
+    "feel": "blues",
+    "feelLabel": "蓝调",
+    "bpm": 130,
+    "famous": false,
+    "chineseTitle": "F 调十二小节蓝调",
+    "difficulty": {
+      "score": 20,
+      "level": "入门"
+    }
+  },
+  {
+    "title": "12 Bar Blues in Bb",
+    "composer": "",
+    "key": "Bb",
+    "timeSignature": "4/4",
+    "beats": 4,
+    "sections": [
+      {
+        "label": "A",
+        "main": [
+          [
+            {
+              "symbol": "Bb7",
+              "root": 10,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "7",
+              "intervals": [
+                0,
+                4,
+                7,
+                10
+              ],
+              "pitchClasses": [
+                10,
+                2,
+                5,
+                8
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "Eb7",
+              "root": 3,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "7",
+              "intervals": [
+                0,
+                4,
+                7,
+                10
+              ],
+              "pitchClasses": [
+                3,
+                7,
+                10,
+                1
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "Bb7",
+              "root": 10,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "7",
+              "intervals": [
+                0,
+                4,
+                7,
+                10
+              ],
+              "pitchClasses": [
+                10,
+                2,
+                5,
+                8
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "Bb7",
+              "root": 10,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "7",
+              "intervals": [
+                0,
+                4,
+                7,
+                10
+              ],
+              "pitchClasses": [
+                10,
+                2,
+                5,
+                8
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "Eb7",
+              "root": 3,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "7",
+              "intervals": [
+                0,
+                4,
+                7,
+                10
+              ],
+              "pitchClasses": [
+                3,
+                7,
+                10,
+                1
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "Eb7",
+              "root": 3,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "7",
+              "intervals": [
+                0,
+                4,
+                7,
+                10
+              ],
+              "pitchClasses": [
+                3,
+                7,
+                10,
+                1
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "Bb7",
+              "root": 10,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "7",
+              "intervals": [
+                0,
+                4,
+                7,
+                10
+              ],
+              "pitchClasses": [
+                10,
+                2,
+                5,
+                8
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "Bb7",
+              "root": 10,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "7",
+              "intervals": [
+                0,
+                4,
+                7,
+                10
+              ],
+              "pitchClasses": [
+                10,
+                2,
+                5,
+                8
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "F7",
+              "root": 5,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "7",
+              "intervals": [
+                0,
+                4,
+                7,
+                10
+              ],
+              "pitchClasses": [
+                5,
+                9,
+                0,
+                3
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "Eb7",
+              "root": 3,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "7",
+              "intervals": [
+                0,
+                4,
+                7,
+                10
+              ],
+              "pitchClasses": [
+                3,
+                7,
+                10,
+                1
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "Bb7",
+              "root": 10,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "7",
+              "intervals": [
+                0,
+                4,
+                7,
+                10
+              ],
+              "pitchClasses": [
+                10,
+                2,
+                5,
+                8
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "F7",
+              "root": 5,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "7",
+              "intervals": [
+                0,
+                4,
+                7,
+                10
+              ],
+              "pitchClasses": [
+                5,
+                9,
+                0,
+                3
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ]
+        ],
+        "endings": []
+      }
+    ],
+    "barCount": 12,
+    "feel": "blues",
+    "feelLabel": "蓝调",
+    "bpm": 130,
+    "famous": false,
+    "chineseTitle": "降 B 调十二小节蓝调",
+    "difficulty": {
+      "score": 20,
+      "level": "入门"
+    }
+  },
+  {
+    "title": "Auld Lang Syne",
+    "composer": "",
+    "key": "C",
+    "timeSignature": "4/4",
+    "beats": 4,
+    "sections": [
+      {
+        "label": "1",
+        "main": [
+          [
+            {
+              "symbol": "C",
+              "root": 0,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "",
+              "intervals": [
+                0,
+                4,
+                7
+              ],
+              "pitchClasses": [
+                0,
+                4,
+                7
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "G7",
+              "root": 7,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "7",
+              "intervals": [
+                0,
+                4,
+                7,
+                10
+              ],
+              "pitchClasses": [
+                7,
+                11,
+                2,
+                5
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "C",
+              "root": 0,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "",
+              "intervals": [
+                0,
+                4,
+                7
+              ],
+              "pitchClasses": [
+                0,
+                4,
+                7
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "F",
+              "root": 5,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "",
+              "intervals": [
+                0,
+                4,
+                7
+              ],
+              "pitchClasses": [
+                5,
+                9,
+                0
+              ],
+              "start": 0,
+              "duration": 0.5
+            },
+            {
+              "symbol": "C",
+              "root": 0,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "",
+              "intervals": [
+                0,
+                4,
+                7
+              ],
+              "pitchClasses": [
+                0,
+                4,
+                7
+              ],
+              "start": 0.5,
+              "duration": 0.5
+            }
+          ],
+          [
+            {
+              "symbol": "F",
+              "root": 5,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "",
+              "intervals": [
+                0,
+                4,
+                7
+              ],
+              "pitchClasses": [
+                5,
+                9,
+                0
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "C",
+              "root": 0,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "",
+              "intervals": [
+                0,
+                4,
+                7
+              ],
+              "pitchClasses": [
+                0,
+                4,
+                7
+              ],
+              "start": 0,
+              "duration": 0.5
+            },
+            {
+              "symbol": "G7",
+              "root": 7,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "7",
+              "intervals": [
+                0,
+                4,
+                7,
+                10
+              ],
+              "pitchClasses": [
+                7,
+                11,
+                2,
+                5
+              ],
+              "start": 0.5,
+              "duration": 0.5
+            }
+          ],
+          [
+            {
+              "symbol": "C",
+              "root": 0,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "",
+              "intervals": [
+                0,
+                4,
+                7
+              ],
+              "pitchClasses": [
+                0,
+                4,
+                7
+              ],
+              "start": 0,
+              "duration": 0.5
+            },
+            {
+              "symbol": "G7",
+              "root": 7,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "7",
+              "intervals": [
+                0,
+                4,
+                7,
+                10
+              ],
+              "pitchClasses": [
+                7,
+                11,
+                2,
+                5
+              ],
+              "start": 0.5,
+              "duration": 0.5
+            }
+          ],
+          [
+            {
+              "symbol": "C",
+              "root": 0,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "",
+              "intervals": [
+                0,
+                4,
+                7
+              ],
+              "pitchClasses": [
+                0,
+                4,
+                7
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "C",
+              "root": 0,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "",
+              "intervals": [
+                0,
+                4,
+                7
+              ],
+              "pitchClasses": [
+                0,
+                4,
+                7
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "G7",
+              "root": 7,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "7",
+              "intervals": [
+                0,
+                4,
+                7,
+                10
+              ],
+              "pitchClasses": [
+                7,
+                11,
+                2,
+                5
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "C",
+              "root": 0,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "",
+              "intervals": [
+                0,
+                4,
+                7
+              ],
+              "pitchClasses": [
+                0,
+                4,
+                7
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "F",
+              "root": 5,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "",
+              "intervals": [
+                0,
+                4,
+                7
+              ],
+              "pitchClasses": [
+                5,
+                9,
+                0
+              ],
+              "start": 0,
+              "duration": 0.5
+            },
+            {
+              "symbol": "C",
+              "root": 0,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "",
+              "intervals": [
+                0,
+                4,
+                7
+              ],
+              "pitchClasses": [
+                0,
+                4,
+                7
+              ],
+              "start": 0.5,
+              "duration": 0.5
+            }
+          ],
+          [
+            {
+              "symbol": "F",
+              "root": 5,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "",
+              "intervals": [
+                0,
+                4,
+                7
+              ],
+              "pitchClasses": [
+                5,
+                9,
+                0
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "C",
+              "root": 0,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "",
+              "intervals": [
+                0,
+                4,
+                7
+              ],
+              "pitchClasses": [
+                0,
+                4,
+                7
+              ],
+              "start": 0,
+              "duration": 0.5
+            },
+            {
+              "symbol": "G7",
+              "root": 7,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "7",
+              "intervals": [
+                0,
+                4,
+                7,
+                10
+              ],
+              "pitchClasses": [
+                7,
+                11,
+                2,
+                5
+              ],
+              "start": 0.5,
+              "duration": 0.5
+            }
+          ],
+          [
+            {
+              "symbol": "C",
+              "root": 0,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "",
+              "intervals": [
+                0,
+                4,
+                7
+              ],
+              "pitchClasses": [
+                0,
+                4,
+                7
+              ],
+              "start": 0,
+              "duration": 0.5
+            },
+            {
+              "symbol": "G7",
+              "root": 7,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "7",
+              "intervals": [
+                0,
+                4,
+                7,
+                10
+              ],
+              "pitchClasses": [
+                7,
+                11,
+                2,
+                5
+              ],
+              "start": 0.5,
+              "duration": 0.5
+            }
+          ],
+          [
+            {
+              "symbol": "C",
+              "root": 0,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "",
+              "intervals": [
+                0,
+                4,
+                7
+              ],
+              "pitchClasses": [
+                0,
+                4,
+                7
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ]
+        ],
+        "endings": []
+      }
+    ],
+    "barCount": 16,
+    "feel": "swing",
+    "feelLabel": "摇摆（中速）",
+    "bpm": 130,
+    "famous": false,
+    "chineseTitle": "友谊地久天长",
+    "difficulty": {
+      "score": 25,
+      "level": "入门"
+    }
+  },
+  {
+    "title": "Jolly Old Saint Nicholas",
+    "composer": "",
+    "key": "C",
+    "timeSignature": "4/4",
+    "beats": 4,
+    "sections": [
+      {
+        "label": "1",
+        "main": [
+          [
+            {
+              "symbol": "C",
+              "root": 0,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "",
+              "intervals": [
+                0,
+                4,
+                7
+              ],
+              "pitchClasses": [
+                0,
+                4,
+                7
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "G7",
+              "root": 7,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "7",
+              "intervals": [
+                0,
+                4,
+                7,
+                10
+              ],
+              "pitchClasses": [
+                7,
+                11,
+                2,
+                5
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "G7",
+              "root": 7,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "7",
+              "intervals": [
+                0,
+                4,
+                7,
+                10
+              ],
+              "pitchClasses": [
+                7,
+                11,
+                2,
+                5
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "C",
+              "root": 0,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "",
+              "intervals": [
+                0,
+                4,
+                7
+              ],
+              "pitchClasses": [
+                0,
+                4,
+                7
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "C",
+              "root": 0,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "",
+              "intervals": [
+                0,
+                4,
+                7
+              ],
+              "pitchClasses": [
+                0,
+                4,
+                7
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "G7",
+              "root": 7,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "7",
+              "intervals": [
+                0,
+                4,
+                7,
+                10
+              ],
+              "pitchClasses": [
+                7,
+                11,
+                2,
+                5
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "G7",
+              "root": 7,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "7",
+              "intervals": [
+                0,
+                4,
+                7,
+                10
+              ],
+              "pitchClasses": [
+                7,
+                11,
+                2,
+                5
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "C",
+              "root": 0,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "",
+              "intervals": [
+                0,
+                4,
+                7
+              ],
+              "pitchClasses": [
+                0,
+                4,
+                7
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "F",
+              "root": 5,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "",
+              "intervals": [
+                0,
+                4,
+                7
+              ],
+              "pitchClasses": [
+                5,
+                9,
+                0
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "C",
+              "root": 0,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "",
+              "intervals": [
+                0,
+                4,
+                7
+              ],
+              "pitchClasses": [
+                0,
+                4,
+                7
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "G7",
+              "root": 7,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "7",
+              "intervals": [
+                0,
+                4,
+                7,
+                10
+              ],
+              "pitchClasses": [
+                7,
+                11,
+                2,
+                5
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "C",
+              "root": 0,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "",
+              "intervals": [
+                0,
+                4,
+                7
+              ],
+              "pitchClasses": [
+                0,
+                4,
+                7
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "F",
+              "root": 5,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "",
+              "intervals": [
+                0,
+                4,
+                7
+              ],
+              "pitchClasses": [
+                5,
+                9,
+                0
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "C",
+              "root": 0,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "",
+              "intervals": [
+                0,
+                4,
+                7
+              ],
+              "pitchClasses": [
+                0,
+                4,
+                7
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "G7",
+              "root": 7,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "7",
+              "intervals": [
+                0,
+                4,
+                7,
+                10
+              ],
+              "pitchClasses": [
+                7,
+                11,
+                2,
+                5
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ],
+          [
+            {
+              "symbol": "C",
+              "root": 0,
+              "bass": null,
+              "quality": "dominant",
+              "suffix": "",
+              "intervals": [
+                0,
+                4,
+                7
+              ],
+              "pitchClasses": [
+                0,
+                4,
+                7
+              ],
+              "start": 0,
+              "duration": 1
+            }
+          ]
+        ],
+        "endings": []
+      }
+    ],
+    "barCount": 16,
+    "feel": "swing",
+    "feelLabel": "摇摆（中速）",
+    "bpm": 130,
+    "famous": false,
+    "chineseTitle": "亲爱的圣尼古拉",
+    "difficulty": {
+      "score": 20,
+      "level": "入门"
+    }
+  }
+]

@@ -1,0 +1,26 @@
+{
+  "name": "jazz-no-drums",
+  "version": "0.1.0",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "setup": "node tools/setup.mjs",
+    "dev": "node tools/server.mjs",
+    "test": "node --test",
+    "pack": "node tools/pack.mjs",
+    "build-library": "node tools/build-library.mjs"
+  },
+  "dependencies": {
+    "spessasynth_lib": "latest"
+  },
+  "devDependencies": {
+    "@electron/packager": "latest",
+    "electron": "latest",
+    "http-server": "latest",
+    "pngjs": "^7.0.0",
+    "prettier": "^3.10.2",
+    "puppeteer-core": "^26.0.0"
+  },
+  "main": "electron/main.js"
+}

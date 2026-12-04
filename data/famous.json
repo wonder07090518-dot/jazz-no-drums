@@ -1,0 +1,1691 @@
+[
+  {
+    "title": "Autumn Leaves",
+    "chineseTitle": "秋叶",
+    "bpm": 130,
+    "feel": "swing"
+  },
+  {
+    "title": "Blue Bossa",
+    "chineseTitle": "蓝色波萨",
+    "bpm": 140,
+    "feel": "bossa"
+  },
+  {
+    "title": "So What",
+    "chineseTitle": "那又怎样",
+    "bpm": 135,
+    "feel": "swing"
+  },
+  {
+    "title": "Giant Steps",
+    "chineseTitle": "巨人的脚步",
+    "bpm": 280,
+    "feel": "swing"
+  },
+  {
+    "title": "Cherokee",
+    "chineseTitle": "切罗基",
+    "bpm": 270,
+    "feel": "swing"
+  },
+  {
+    "title": "Take The A Train",
+    "chineseTitle": "乘 A 线列车",
+    "bpm": 170,
+    "feel": "swing"
+  },
+  {
+    "title": "Fly Me To The Moon",
+    "chineseTitle": "带我飞向月球",
+    "bpm": 120,
+    "feel": "swing"
+  },
+  {
+    "title": "Misty",
+    "chineseTitle": "迷雾",
+    "bpm": 75,
+    "feel": "ballad"
+  },
+  {
+    "title": "Blue Monk",
+    "chineseTitle": "蓝色蒙克",
+    "bpm": 110,
+    "feel": "blues"
+  },
+  {
+    "title": "Bags' Groove",
+    "chineseTitle": "巴格的律动",
+    "bpm": 110,
+    "feel": "blues"
+  },
+  {
+    "title": "All The Things You Are",
+    "chineseTitle": "你就是一切",
+    "bpm": 145,
+    "feel": "swing"
+  },
+  {
+    "title": "Satin Doll",
+    "chineseTitle": "缎面娃娃",
+    "bpm": 150,
+    "feel": "swing"
+  },
+  {
+    "title": "The Girl From Ipanema",
+    "chineseTitle": "伊帕内玛女孩",
+    "bpm": 130,
+    "feel": "bossa",
+    "aliases": [
+      "Girl From Ipanema, The"
+    ]
+  },
+  {
+    "title": "Donna Lee",
+    "chineseTitle": "唐娜·李",
+    "bpm": 240,
+    "feel": "swing"
+  },
+  {
+    "title": "Confirmation",
+    "chineseTitle": "确认",
+    "bpm": 230,
+    "feel": "swing"
+  },
+  {
+    "title": "Moment's Notice",
+    "chineseTitle": "转瞬之间",
+    "bpm": 230,
+    "feel": "swing"
+  },
+  {
+    "title": "Countdown",
+    "chineseTitle": "倒数",
+    "bpm": 280,
+    "feel": "swing"
+  },
+  {
+    "title": "Body And Soul",
+    "chineseTitle": "身与心",
+    "bpm": 70,
+    "feel": "ballad"
+  },
+  {
+    "title": "Round Midnight",
+    "chineseTitle": "午夜时分",
+    "bpm": 90,
+    "feel": "swing"
+  },
+  {
+    "title": "Summertime",
+    "chineseTitle": "夏日时光",
+    "bpm": 105,
+    "feel": "swing"
+  },
+  {
+    "title": "My Funny Valentine",
+    "chineseTitle": "我有趣的情人",
+    "bpm": 75,
+    "feel": "ballad"
+  },
+  {
+    "title": "Stella By Starlight",
+    "chineseTitle": "星光下的斯黛拉",
+    "bpm": 145,
+    "feel": "swing"
+  },
+  {
+    "title": "There Will Never Be Another You",
+    "chineseTitle": "再无第二个你",
+    "bpm": 150,
+    "feel": "swing"
+  },
+  {
+    "title": "On Green Dolphin Street",
+    "chineseTitle": "绿海豚街",
+    "bpm": 145,
+    "feel": "swing"
+  },
+  {
+    "title": "Night And Day",
+    "chineseTitle": "日与夜",
+    "bpm": 140,
+    "feel": "swing"
+  },
+  {
+    "title": "My Favorite Things",
+    "chineseTitle": "我最爱的事物",
+    "bpm": 160,
+    "feel": "waltz"
+  },
+  {
+    "title": "Take Five",
+    "chineseTitle": "五拍",
+    "bpm": 170,
+    "feel": "swing"
+  },
+  {
+    "title": "All Of Me",
+    "chineseTitle": "我的全部",
+    "bpm": 140,
+    "feel": "swing"
+  },
+  {
+    "title": "A Night In Tunisia",
+    "chineseTitle": "突尼斯之夜",
+    "bpm": 180,
+    "feel": "latin"
+  },
+  {
+    "title": "Caravan",
+    "chineseTitle": "商队",
+    "bpm": 170,
+    "feel": "latin"
+  },
+  {
+    "title": "In A Sentimental Mood",
+    "chineseTitle": "感伤情怀",
+    "bpm": 75,
+    "feel": "ballad"
+  },
+  {
+    "title": "It Don't Mean A Thing",
+    "chineseTitle": "没有摇摆就没有意义",
+    "bpm": 170,
+    "feel": "swing"
+  },
+  {
+    "title": "Mood Indigo",
+    "chineseTitle": "靛色情绪",
+    "bpm": 80,
+    "feel": "ballad"
+  },
+  {
+    "title": "Sophisticated Lady",
+    "chineseTitle": "优雅女士",
+    "bpm": 75,
+    "feel": "ballad"
+  },
+  {
+    "title": "Maiden Voyage",
+    "chineseTitle": "处女航",
+    "bpm": 135,
+    "feel": "even8"
+  },
+  {
+    "title": "Footprints",
+    "chineseTitle": "足迹",
+    "bpm": 135,
+    "feel": "waltz"
+  },
+  {
+    "title": "Cantaloupe Island",
+    "chineseTitle": "哈密瓜岛",
+    "bpm": 115,
+    "feel": "even8"
+  },
+  {
+    "title": "Watermelon Man",
+    "chineseTitle": "西瓜人",
+    "bpm": 115,
+    "feel": "even8"
+  },
+  {
+    "title": "Song For My Father",
+    "chineseTitle": "献给父亲的歌",
+    "bpm": 135,
+    "feel": "latin"
+  },
+  {
+    "title": "Recorda Me",
+    "chineseTitle": "请记住我",
+    "bpm": 140,
+    "feel": "latin"
+  },
+  {
+    "title": "Dolphin Dance",
+    "chineseTitle": "海豚之舞",
+    "bpm": 145,
+    "feel": "swing"
+  },
+  {
+    "title": "Desafinado",
+    "chineseTitle": "跑调",
+    "bpm": 135,
+    "feel": "bossa"
+  },
+  {
+    "title": "Corcovado",
+    "chineseTitle": "驼背山",
+    "bpm": 120,
+    "feel": "bossa"
+  },
+  {
+    "title": "Wave",
+    "chineseTitle": "海浪",
+    "bpm": 130,
+    "feel": "bossa"
+  },
+  {
+    "title": "Black Orpheus",
+    "chineseTitle": "黑人奥菲斯",
+    "bpm": 140,
+    "feel": "bossa",
+    "aliases": [
+      "Manha De Carnaval (Black Orpheus)"
+    ]
+  },
+  {
+    "title": "How High The Moon",
+    "chineseTitle": "月亮有多高",
+    "bpm": 170,
+    "feel": "swing"
+  },
+  {
+    "title": "Ornithology",
+    "chineseTitle": "鸟类学",
+    "bpm": 220,
+    "feel": "swing"
+  },
+  {
+    "title": "Anthropology",
+    "chineseTitle": "人类学",
+    "bpm": 230,
+    "feel": "swing"
+  },
+  {
+    "title": "Scrapple From The Apple",
+    "chineseTitle": "苹果碎片",
+    "bpm": 220,
+    "feel": "swing"
+  },
+  {
+    "title": "Billie's Bounce",
+    "chineseTitle": "比莉的弹跳",
+    "bpm": 165,
+    "feel": "blues"
+  },
+  {
+    "title": "Now's The Time",
+    "chineseTitle": "就是现在",
+    "bpm": 150,
+    "feel": "blues"
+  },
+  {
+    "title": "Straight No Chaser",
+    "chineseTitle": "直饮不兑",
+    "bpm": 150,
+    "feel": "blues"
+  },
+  {
+    "title": "Blue In Green",
+    "chineseTitle": "绿色中的忧郁",
+    "bpm": 65,
+    "feel": "ballad"
+  },
+  {
+    "title": "Freddie Freeloader",
+    "chineseTitle": "弗雷迪",
+    "bpm": 125,
+    "feel": "blues"
+  },
+  {
+    "title": "All Blues",
+    "chineseTitle": "全是蓝调",
+    "bpm": 120,
+    "feel": "blues"
+  },
+  {
+    "title": "Solar",
+    "chineseTitle": "太阳",
+    "bpm": 150,
+    "feel": "swing"
+  },
+  {
+    "title": "Four",
+    "chineseTitle": "四",
+    "bpm": 180,
+    "feel": "swing"
+  },
+  {
+    "title": "Tune Up",
+    "chineseTitle": "调音",
+    "bpm": 180,
+    "feel": "swing"
+  },
+  {
+    "title": "Oleo",
+    "chineseTitle": "奥利奥",
+    "bpm": 220,
+    "feel": "swing"
+  },
+  {
+    "title": "Doxy",
+    "chineseTitle": "多克西",
+    "bpm": 130,
+    "feel": "swing"
+  },
+  {
+    "title": "St Thomas",
+    "chineseTitle": "圣托马斯",
+    "bpm": 180,
+    "feel": "latin"
+  },
+  {
+    "title": "Airegin",
+    "chineseTitle": "艾瑞金",
+    "bpm": 220,
+    "feel": "swing"
+  },
+  {
+    "title": "Naima",
+    "chineseTitle": "奈玛",
+    "bpm": 65,
+    "feel": "ballad"
+  },
+  {
+    "title": "Impressions",
+    "chineseTitle": "印象",
+    "bpm": 210,
+    "feel": "swing"
+  },
+  {
+    "title": "Mr P C",
+    "chineseTitle": "献给 P.C.先生",
+    "bpm": 230,
+    "feel": "swing"
+  },
+  {
+    "title": "Equinox",
+    "chineseTitle": "春分",
+    "bpm": 120,
+    "feel": "blues"
+  },
+  {
+    "title": "C Jam Blues",
+    "chineseTitle": "C 调蓝调",
+    "bpm": 145,
+    "feel": "blues"
+  },
+  {
+    "title": "Saint James Infirmary",
+    "chineseTitle": "圣詹姆斯医院",
+    "bpm": 90,
+    "feel": "blues",
+    "aliases": [
+      "St. James Infirmary"
+    ]
+  },
+  {
+    "title": "Sweet Georgia Brown",
+    "chineseTitle": "甜蜜的乔治亚·布朗",
+    "bpm": 190,
+    "feel": "swing"
+  },
+  {
+    "title": "After You've Gone",
+    "chineseTitle": "你走之后",
+    "bpm": 160,
+    "feel": "swing"
+  },
+  {
+    "title": "Honeysuckle Rose",
+    "chineseTitle": "金银花玫瑰",
+    "bpm": 165,
+    "feel": "swing"
+  },
+  {
+    "title": "Ain't Misbehavin'",
+    "chineseTitle": "乖乖听话",
+    "bpm": 130,
+    "feel": "swing"
+  },
+  {
+    "title": "I'm Beginning To See The Light",
+    "chineseTitle": "我开始看到光明",
+    "bpm": 140,
+    "feel": "swing"
+  },
+  {
+    "title": "Exactly Like You",
+    "chineseTitle": "就像你一样",
+    "bpm": 150,
+    "feel": "swing"
+  },
+  {
+    "title": "Just Friends",
+    "chineseTitle": "只是朋友",
+    "bpm": 160,
+    "feel": "swing"
+  },
+  {
+    "title": "I Remember You",
+    "chineseTitle": "我记得你",
+    "bpm": 145,
+    "feel": "swing"
+  },
+  {
+    "title": "Someday My Prince Will Come",
+    "chineseTitle": "总有一天王子会来",
+    "bpm": 150,
+    "feel": "waltz"
+  },
+  {
+    "title": "My Romance",
+    "chineseTitle": "我的浪漫",
+    "bpm": 110,
+    "feel": "swing"
+  },
+  {
+    "title": "My Foolish Heart",
+    "chineseTitle": "我愚笨的心",
+    "bpm": 65,
+    "feel": "ballad"
+  },
+  {
+    "title": "I Fall In Love Too Easily",
+    "chineseTitle": "我太容易坠入爱河",
+    "bpm": 65,
+    "feel": "ballad"
+  },
+  {
+    "title": "But Not For Me",
+    "chineseTitle": "但不是为我",
+    "bpm": 140,
+    "feel": "swing"
+  },
+  {
+    "title": "I Got Rhythm",
+    "chineseTitle": "我有节奏",
+    "bpm": 190,
+    "feel": "swing"
+  },
+  {
+    "title": "Someone To Watch Over Me",
+    "chineseTitle": "守护我的人",
+    "bpm": 70,
+    "feel": "ballad"
+  },
+  {
+    "title": "Embraceable You",
+    "chineseTitle": "可拥抱的你",
+    "bpm": 70,
+    "feel": "ballad"
+  },
+  {
+    "title": "Lullaby Of Birdland",
+    "chineseTitle": "鸟园摇篮曲",
+    "bpm": 170,
+    "feel": "swing"
+  },
+  {
+    "title": "Alice In Wonderland",
+    "chineseTitle": "爱丽丝梦游仙境",
+    "bpm": 150,
+    "feel": "waltz"
+  },
+  {
+    "title": "Beautiful Love",
+    "chineseTitle": "美丽的爱",
+    "bpm": 130,
+    "feel": "swing"
+  },
+  {
+    "title": "Alone Together",
+    "chineseTitle": "独自相伴",
+    "bpm": 145,
+    "feel": "swing"
+  },
+  {
+    "title": "You Don't Know What Love Is",
+    "chineseTitle": "你不懂什么是爱",
+    "bpm": 75,
+    "feel": "ballad"
+  },
+  {
+    "title": "I Love You",
+    "chineseTitle": "我爱你",
+    "bpm": 165,
+    "feel": "swing"
+  },
+  {
+    "title": "What Is This Thing Called Love",
+    "chineseTitle": "何谓爱情",
+    "bpm": 170,
+    "feel": "swing"
+  },
+  {
+    "title": "Just One Of Those Things",
+    "chineseTitle": "不过如此",
+    "bpm": 180,
+    "feel": "swing"
+  },
+  {
+    "title": "Love For Sale",
+    "chineseTitle": "出售爱情",
+    "bpm": 160,
+    "feel": "swing"
+  },
+  {
+    "title": "I've Got You Under My Skin",
+    "chineseTitle": "你深藏我心",
+    "bpm": 140,
+    "feel": "swing"
+  },
+  {
+    "title": "My One And Only Love",
+    "chineseTitle": "我唯一的爱",
+    "bpm": 70,
+    "feel": "ballad"
+  },
+  {
+    "title": "Have You Met Miss Jones",
+    "chineseTitle": "你见过琼斯小姐吗",
+    "bpm": 170,
+    "feel": "swing"
+  },
+  {
+    "title": "There Is No Greater Love",
+    "chineseTitle": "没有更伟大的爱",
+    "bpm": 130,
+    "feel": "swing"
+  },
+  {
+    "title": "On The Sunny Side Of The Street",
+    "chineseTitle": "街道阳光的一面",
+    "bpm": 130,
+    "feel": "swing"
+  },
+  {
+    "title": "Pennies From Heaven",
+    "chineseTitle": "天降铜钱",
+    "bpm": 150,
+    "feel": "swing"
+  },
+  {
+    "title": "Stompin' At The Savoy",
+    "chineseTitle": "萨沃伊舞步",
+    "bpm": 170,
+    "feel": "swing"
+  },
+  {
+    "title": "These Foolish Things",
+    "chineseTitle": "这些愚蠢的小事",
+    "bpm": 75,
+    "feel": "ballad"
+  },
+  {
+    "title": "What A Wonderful World",
+    "chineseTitle": "多么美好的世界",
+    "bpm": 70,
+    "feel": "ballad"
+  },
+  {
+    "title": "Georgia On My Mind",
+    "chineseTitle": "心中的乔治亚",
+    "bpm": 75,
+    "feel": "ballad"
+  },
+  {
+    "title": "Bye Bye Blackbird",
+    "chineseTitle": "再见黑鸟",
+    "bpm": 130,
+    "feel": "swing"
+  },
+  {
+    "title": "All The Way",
+    "chineseTitle": "一路相伴",
+    "bpm": 70,
+    "feel": "ballad"
+  },
+  {
+    "title": "Here's That Rainy Day",
+    "chineseTitle": "又是那个雨天",
+    "bpm": 70,
+    "feel": "ballad"
+  },
+  {
+    "title": "I'll Remember April",
+    "chineseTitle": "我会记住四月",
+    "bpm": 180,
+    "feel": "swing"
+  },
+  {
+    "title": "Joy Spring",
+    "chineseTitle": "春日喜悦",
+    "bpm": 210,
+    "feel": "swing"
+  },
+  {
+    "title": "Daahoud",
+    "chineseTitle": "达胡德",
+    "bpm": 210,
+    "feel": "swing"
+  },
+  {
+    "title": "Along Came Betty",
+    "chineseTitle": "贝蒂来了",
+    "bpm": 150,
+    "feel": "swing"
+  },
+  {
+    "title": "Whisper Not",
+    "chineseTitle": "不要低语",
+    "bpm": 145,
+    "feel": "swing"
+  },
+  {
+    "title": "Work Song",
+    "chineseTitle": "劳动号子",
+    "bpm": 125,
+    "feel": "blues"
+  },
+  {
+    "title": "Mercy Mercy Mercy",
+    "chineseTitle": "怜悯",
+    "bpm": 105,
+    "feel": "even8"
+  },
+  {
+    "title": "Red Clay",
+    "chineseTitle": "红土",
+    "bpm": 120,
+    "feel": "even8"
+  },
+  {
+    "title": "Little Sunflower",
+    "chineseTitle": "小向日葵",
+    "bpm": 115,
+    "feel": "even8"
+  },
+  {
+    "title": "Afro Blue",
+    "chineseTitle": "非洲蓝调",
+    "bpm": 150,
+    "feel": "waltz"
+  },
+  {
+    "title": "Nardis",
+    "chineseTitle": "纳迪斯",
+    "bpm": 145,
+    "feel": "swing"
+  },
+  {
+    "title": "Waltz For Debby",
+    "chineseTitle": "献给黛比的华尔兹",
+    "bpm": 150,
+    "feel": "waltz"
+  },
+  {
+    "title": "Four On Six",
+    "chineseTitle": "四对六",
+    "bpm": 200,
+    "feel": "swing"
+  },
+  {
+    "title": "West Coast Blues",
+    "chineseTitle": "西海岸蓝调",
+    "bpm": 150,
+    "feel": "blues"
+  },
+  {
+    "title": "One Note Samba",
+    "chineseTitle": "单音桑巴",
+    "bpm": 150,
+    "feel": "bossa"
+  },
+  {
+    "title": "How Insensitive",
+    "chineseTitle": "多么麻木",
+    "bpm": 120,
+    "feel": "bossa"
+  },
+  {
+    "title": "Meditation",
+    "chineseTitle": "沉思",
+    "bpm": 125,
+    "feel": "bossa"
+  },
+  {
+    "title": "Lover Man",
+    "chineseTitle": "情人",
+    "bpm": 75,
+    "feel": "ballad"
+  },
+  {
+    "title": "Polka Dots And Moonbeams",
+    "chineseTitle": "圆点与月光",
+    "bpm": 75,
+    "feel": "ballad"
+  },
+  {
+    "title": "Darn That Dream",
+    "chineseTitle": "该死的梦",
+    "bpm": 70,
+    "feel": "ballad"
+  },
+  {
+    "title": "I Can't Get Started",
+    "chineseTitle": "无从开始",
+    "bpm": 75,
+    "feel": "ballad"
+  },
+  {
+    "title": "I Should Care",
+    "chineseTitle": "我应该在乎",
+    "bpm": 75,
+    "feel": "ballad"
+  },
+  {
+    "title": "My Ideal",
+    "chineseTitle": "我的理想",
+    "bpm": 75,
+    "feel": "ballad"
+  },
+  {
+    "title": "I Remember Clifford",
+    "chineseTitle": "怀念克利福德",
+    "bpm": 70,
+    "feel": "ballad"
+  },
+  {
+    "title": "A Foggy Day",
+    "chineseTitle": "雾蒙蒙的一天",
+    "bpm": 130,
+    "feel": "swing"
+  },
+  {
+    "title": "A Child Is Born",
+    "chineseTitle": "孩子诞生",
+    "bpm": 150,
+    "feel": "waltz"
+  },
+  {
+    "title": "A Flower Is A Lovesome Thing",
+    "chineseTitle": "花儿可爱",
+    "bpm": 62,
+    "feel": "ballad"
+  },
+  {
+    "title": "A Fine Romance",
+    "chineseTitle": "美好恋情",
+    "bpm": 130,
+    "feel": "swing"
+  },
+  {
+    "title": "A Nightingale Sang In Berkeley Square",
+    "chineseTitle": "夜莺在伯克利广场歌唱",
+    "bpm": 62,
+    "feel": "ballad"
+  },
+  {
+    "title": "A Time For Love",
+    "chineseTitle": "爱的时光",
+    "bpm": 62,
+    "feel": "ballad"
+  },
+  {
+    "title": "Afternoon In Paris",
+    "chineseTitle": "巴黎午后",
+    "bpm": 130,
+    "feel": "swing"
+  },
+  {
+    "title": "Ain't She Sweet",
+    "chineseTitle": "她多甜美",
+    "bpm": 130,
+    "feel": "swing"
+  },
+  {
+    "title": "Alfie",
+    "chineseTitle": "阿尔菲",
+    "bpm": 62,
+    "feel": "ballad"
+  },
+  {
+    "title": "All Alone",
+    "chineseTitle": "独自一人",
+    "bpm": 150,
+    "feel": "waltz"
+  },
+  {
+    "title": "All Or Nothing At All",
+    "chineseTitle": "要么全部要么全无",
+    "bpm": 130,
+    "feel": "swing"
+  },
+  {
+    "title": "Almost Like Being In Love",
+    "chineseTitle": "仿佛坠入爱河",
+    "bpm": 130,
+    "feel": "swing"
+  },
+  {
+    "title": "Angel Eyes",
+    "chineseTitle": "天使之眼",
+    "bpm": 62,
+    "feel": "ballad"
+  },
+  {
+    "title": "April In Paris",
+    "chineseTitle": "巴黎四月",
+    "bpm": 130,
+    "feel": "swing"
+  },
+  {
+    "title": "As Time Goes By",
+    "chineseTitle": "时光流逝",
+    "bpm": 62,
+    "feel": "ballad"
+  },
+  {
+    "title": "Au Privave",
+    "chineseTitle": "奥普里瓦夫",
+    "bpm": 130,
+    "feel": "swing"
+  },
+  {
+    "title": "Autumn In New York",
+    "chineseTitle": "纽约的秋天",
+    "bpm": 62,
+    "feel": "ballad"
+  },
+  {
+    "title": "Basin Street Blues",
+    "chineseTitle": "盆地街蓝调",
+    "bpm": 130,
+    "feel": "swing"
+  },
+  {
+    "title": "Beatrice",
+    "chineseTitle": "碧翠丝",
+    "bpm": 130,
+    "feel": "swing"
+  },
+  {
+    "title": "Bernie's Tune",
+    "chineseTitle": "伯尼之歌",
+    "bpm": 130,
+    "feel": "swing"
+  },
+  {
+    "title": "Besame Mucho",
+    "chineseTitle": "深情相拥",
+    "bpm": 135,
+    "feel": "bossa"
+  },
+  {
+    "title": "Bewitched",
+    "chineseTitle": "着迷",
+    "bpm": 62,
+    "feel": "ballad"
+  },
+  {
+    "title": "Black Coffee",
+    "chineseTitle": "黑咖啡",
+    "bpm": 130,
+    "feel": "swing"
+  },
+  {
+    "title": "Blue Moon",
+    "chineseTitle": "蓝月亮",
+    "bpm": 130,
+    "feel": "swing"
+  },
+  {
+    "title": "Bluesette",
+    "chineseTitle": "小蓝调",
+    "bpm": 150,
+    "feel": "waltz"
+  },
+  {
+    "title": "Broadway",
+    "chineseTitle": "百老汇",
+    "bpm": 130,
+    "feel": "swing"
+  },
+  {
+    "title": "But Beautiful",
+    "chineseTitle": "美丽如斯",
+    "bpm": 62,
+    "feel": "ballad"
+  },
+  {
+    "title": "Chelsea Bridge",
+    "chineseTitle": "切尔西桥",
+    "bpm": 62,
+    "feel": "ballad"
+  },
+  {
+    "title": "Come Rain Or Come Shine",
+    "chineseTitle": "风雨无阻",
+    "bpm": 130,
+    "feel": "swing"
+  },
+  {
+    "title": "Con Alma",
+    "chineseTitle": "灵魂",
+    "bpm": 130,
+    "feel": "swing"
+  },
+  {
+    "title": "Cry Me A River",
+    "chineseTitle": "泪流成河",
+    "bpm": 62,
+    "feel": "ballad"
+  },
+  {
+    "title": "Dancing In The Dark",
+    "chineseTitle": "黑暗中起舞",
+    "bpm": 130,
+    "feel": "swing"
+  },
+  {
+    "title": "Days Of Wine And Roses",
+    "chineseTitle": "美酒与玫瑰的日子",
+    "bpm": 130,
+    "feel": "swing"
+  },
+  {
+    "title": "Dear Old Stockholm",
+    "chineseTitle": "亲爱的斯德哥尔摩",
+    "bpm": 130,
+    "feel": "swing"
+  },
+  {
+    "title": "Detour Ahead",
+    "chineseTitle": "前方绕行",
+    "bpm": 62,
+    "feel": "ballad"
+  },
+  {
+    "title": "Dindi",
+    "chineseTitle": "金吉",
+    "bpm": 135,
+    "feel": "bossa"
+  },
+  {
+    "title": "Don't Blame Me",
+    "chineseTitle": "别怪我",
+    "bpm": 62,
+    "feel": "ballad"
+  },
+  {
+    "title": "Dream A Little Dream Of Me",
+    "chineseTitle": "梦见我",
+    "bpm": 62,
+    "feel": "ballad"
+  },
+  {
+    "title": "East Of The Sun",
+    "chineseTitle": "太阳之东",
+    "bpm": 130,
+    "feel": "swing"
+  },
+  {
+    "title": "Easy Living",
+    "chineseTitle": "悠闲生活",
+    "bpm": 62,
+    "feel": "ballad"
+  },
+  {
+    "title": "Easy To Love",
+    "chineseTitle": "容易爱上",
+    "bpm": 130,
+    "feel": "swing"
+  },
+  {
+    "title": "Emily",
+    "chineseTitle": "艾米莉",
+    "bpm": 150,
+    "feel": "waltz"
+  },
+  {
+    "title": "Everything Happens To Me",
+    "chineseTitle": "事事落在我身上",
+    "bpm": 62,
+    "feel": "ballad"
+  },
+  {
+    "title": "Falling In Love With Love",
+    "chineseTitle": "爱上爱情",
+    "bpm": 150,
+    "feel": "waltz"
+  },
+  {
+    "title": "Fascinating Rhythm",
+    "chineseTitle": "迷人的节奏",
+    "bpm": 130,
+    "feel": "swing"
+  },
+  {
+    "title": "Feel Like Makin' Love",
+    "chineseTitle": "渴望爱",
+    "bpm": 130,
+    "feel": "swing"
+  },
+  {
+    "title": "Flamingo",
+    "chineseTitle": "火烈鸟",
+    "bpm": 62,
+    "feel": "ballad"
+  },
+  {
+    "title": "For All We Know",
+    "chineseTitle": "谁能知道",
+    "bpm": 62,
+    "feel": "ballad"
+  },
+  {
+    "title": "Four Brothers",
+    "chineseTitle": "四兄弟",
+    "bpm": 130,
+    "feel": "swing"
+  },
+  {
+    "title": "Get Out Of Town",
+    "chineseTitle": "离开这城市",
+    "bpm": 130,
+    "feel": "swing"
+  },
+  {
+    "title": "Girl Talk",
+    "chineseTitle": "女孩的悄悄话",
+    "bpm": 130,
+    "feel": "swing"
+  },
+  {
+    "title": "God Bless The Child",
+    "chineseTitle": "愿上帝保佑孩子",
+    "bpm": 62,
+    "feel": "ballad"
+  },
+  {
+    "title": "Good Bait",
+    "chineseTitle": "好诱饵",
+    "bpm": 130,
+    "feel": "swing"
+  },
+  {
+    "title": "Goodbye Pork Pie Hat",
+    "chineseTitle": "再见猪肉派帽",
+    "bpm": 62,
+    "feel": "ballad"
+  },
+  {
+    "title": "Groovin' High",
+    "chineseTitle": "尽情摇摆",
+    "bpm": 130,
+    "feel": "swing"
+  },
+  {
+    "title": "Hello Young Lovers",
+    "chineseTitle": "年轻的恋人们",
+    "bpm": 130,
+    "feel": "swing"
+  },
+  {
+    "title": "Hot House",
+    "chineseTitle": "温室",
+    "bpm": 130,
+    "feel": "swing"
+  },
+  {
+    "title": "How Deep Is The Ocean",
+    "chineseTitle": "海有多深",
+    "bpm": 130,
+    "feel": "swing"
+  },
+  {
+    "title": "How Long Has This Been Going On?",
+    "chineseTitle": "这样的日子多久了",
+    "bpm": 62,
+    "feel": "ballad"
+  },
+  {
+    "title": "I Can't Believe That You're In Love With Me",
+    "chineseTitle": "难以相信你爱我",
+    "bpm": 130,
+    "feel": "swing"
+  },
+  {
+    "title": "I Can't Give You Anything But Love",
+    "chineseTitle": "只能给你爱",
+    "bpm": 130,
+    "feel": "swing"
+  },
+  {
+    "title": "I Could Write A Book",
+    "chineseTitle": "我能写一本书",
+    "bpm": 130,
+    "feel": "swing"
+  },
+  {
+    "title": "I Cover The Waterfront",
+    "chineseTitle": "守望海滨",
+    "bpm": 62,
+    "feel": "ballad"
+  },
+  {
+    "title": "I Didn't Know What Time It Was",
+    "chineseTitle": "不知今夕何夕",
+    "bpm": 130,
+    "feel": "swing"
+  },
+  {
+    "title": "I Get A Kick Out Of You",
+    "chineseTitle": "你让我欢喜",
+    "bpm": 130,
+    "feel": "swing"
+  },
+  {
+    "title": "I Hear A Rhapsody",
+    "chineseTitle": "我听见狂想曲",
+    "bpm": 130,
+    "feel": "swing"
+  },
+  {
+    "title": "I Let A Song Go Out Of My Heart",
+    "chineseTitle": "让歌声离开心间",
+    "bpm": 130,
+    "feel": "swing"
+  },
+  {
+    "title": "I Love Paris",
+    "chineseTitle": "我爱巴黎",
+    "bpm": 130,
+    "feel": "swing"
+  },
+  {
+    "title": "I Mean You",
+    "chineseTitle": "我说的就是你",
+    "bpm": 130,
+    "feel": "swing"
+  },
+  {
+    "title": "I Thought About You",
+    "chineseTitle": "我想起了你",
+    "bpm": 62,
+    "feel": "ballad"
+  },
+  {
+    "title": "I Want To Be Happy",
+    "chineseTitle": "我想快乐",
+    "bpm": 130,
+    "feel": "swing"
+  },
+  {
+    "title": "I Wish I Knew",
+    "chineseTitle": "但愿我知道",
+    "bpm": 62,
+    "feel": "ballad"
+  },
+  {
+    "title": "I'll Be Seeing You",
+    "chineseTitle": "我会再见到你",
+    "bpm": 130,
+    "feel": "swing"
+  },
+  {
+    "title": "I'll Close My Eyes",
+    "chineseTitle": "闭上双眼",
+    "bpm": 130,
+    "feel": "swing"
+  },
+  {
+    "title": "I'm Getting Sentimental Over You",
+    "chineseTitle": "为你多愁善感",
+    "bpm": 130,
+    "feel": "swing"
+  },
+  {
+    "title": "I'm Old Fashioned",
+    "chineseTitle": "我很守旧",
+    "bpm": 130,
+    "feel": "swing"
+  },
+  {
+    "title": "If I Should Lose You",
+    "chineseTitle": "如果失去你",
+    "bpm": 130,
+    "feel": "swing"
+  },
+  {
+    "title": "If I Were A Bell",
+    "chineseTitle": "假如我是一口钟",
+    "bpm": 130,
+    "feel": "swing"
+  },
+  {
+    "title": "Imagination",
+    "chineseTitle": "想象",
+    "bpm": 62,
+    "feel": "ballad"
+  },
+  {
+    "title": "In Your Own Sweet Way",
+    "chineseTitle": "以你温柔的方式",
+    "bpm": 130,
+    "feel": "swing"
+  },
+  {
+    "title": "Invitation",
+    "chineseTitle": "邀请",
+    "bpm": 130,
+    "feel": "swing"
+  },
+  {
+    "title": "It Could Happen To You",
+    "chineseTitle": "你也可能遇见",
+    "bpm": 130,
+    "feel": "swing"
+  },
+  {
+    "title": "It Might As Well Be Spring",
+    "chineseTitle": "不妨当作春天",
+    "bpm": 130,
+    "feel": "swing"
+  },
+  {
+    "title": "It's Easy To Remember",
+    "chineseTitle": "容易记得",
+    "bpm": 62,
+    "feel": "ballad"
+  },
+  {
+    "title": "I've Never Been In Love Before",
+    "chineseTitle": "从未恋爱过",
+    "bpm": 130,
+    "feel": "swing"
+  },
+  {
+    "title": "Jeannine",
+    "chineseTitle": "珍妮",
+    "bpm": 130,
+    "feel": "swing"
+  },
+  {
+    "title": "Jitterbug Waltz",
+    "chineseTitle": "吉特巴华尔兹",
+    "bpm": 150,
+    "feel": "waltz"
+  },
+  {
+    "title": "Just In Time",
+    "chineseTitle": "恰逢其时",
+    "bpm": 130,
+    "feel": "swing"
+  },
+  {
+    "title": "Lady Bird",
+    "chineseTitle": "小鸟",
+    "bpm": 130,
+    "feel": "swing"
+  },
+  {
+    "title": "Laura",
+    "chineseTitle": "劳拉",
+    "bpm": 62,
+    "feel": "ballad"
+  },
+  {
+    "title": "Like Someone In Love",
+    "chineseTitle": "像恋爱的人",
+    "bpm": 130,
+    "feel": "swing"
+  },
+  {
+    "title": "Long Ago And Far Away",
+    "chineseTitle": "遥远的过去",
+    "bpm": 130,
+    "feel": "swing"
+  },
+  {
+    "title": "Lover",
+    "chineseTitle": "爱人",
+    "bpm": 130,
+    "feel": "swing"
+  },
+  {
+    "title": "Lucky Southern",
+    "chineseTitle": "幸运的南方",
+    "bpm": 135,
+    "feel": "bossa"
+  },
+  {
+    "title": "Lush Life",
+    "chineseTitle": "繁华生活",
+    "bpm": 62,
+    "feel": "ballad"
+  },
+  {
+    "title": "Mack The Knife",
+    "chineseTitle": "刀客麦克",
+    "bpm": 130,
+    "feel": "swing"
+  },
+  {
+    "title": "Mean To Me",
+    "chineseTitle": "对我无情",
+    "bpm": 130,
+    "feel": "swing"
+  },
+  {
+    "title": "Mona Lisa",
+    "chineseTitle": "蒙娜丽莎",
+    "bpm": 62,
+    "feel": "ballad"
+  },
+  {
+    "title": "Moon River",
+    "chineseTitle": "月亮河",
+    "bpm": 150,
+    "feel": "waltz"
+  },
+  {
+    "title": "Moonlight In Vermont",
+    "chineseTitle": "佛蒙特月光",
+    "bpm": 62,
+    "feel": "ballad"
+  },
+  {
+    "title": "Moonlight Serenade",
+    "chineseTitle": "月光小夜曲",
+    "bpm": 62,
+    "feel": "ballad"
+  },
+  {
+    "title": "More Than You Know",
+    "chineseTitle": "超乎你所知",
+    "bpm": 62,
+    "feel": "ballad"
+  },
+  {
+    "title": "My Little Suede Shoes",
+    "chineseTitle": "我的绒面小鞋",
+    "bpm": 150,
+    "feel": "latin"
+  },
+  {
+    "title": "My Shining Hour",
+    "chineseTitle": "我的光辉时刻",
+    "bpm": 130,
+    "feel": "swing"
+  },
+  {
+    "title": "My Ship",
+    "chineseTitle": "我的船",
+    "bpm": 62,
+    "feel": "ballad"
+  },
+  {
+    "title": "Nature Boy",
+    "chineseTitle": "自然之子",
+    "bpm": 62,
+    "feel": "ballad"
+  },
+  {
+    "title": "Old Devil Moon",
+    "chineseTitle": "魔鬼月亮",
+    "bpm": 130,
+    "feel": "swing"
+  },
+  {
+    "title": "On A Clear Day",
+    "chineseTitle": "晴朗的一天",
+    "bpm": 130,
+    "feel": "swing"
+  },
+  {
+    "title": "Once I Loved",
+    "chineseTitle": "我曾爱过",
+    "bpm": 135,
+    "feel": "bossa"
+  },
+  {
+    "title": "One For My Baby",
+    "chineseTitle": "为我的爱人再来一杯",
+    "bpm": 62,
+    "feel": "ballad"
+  },
+  {
+    "title": "Out Of Nowhere",
+    "chineseTitle": "不知从何而来",
+    "bpm": 130,
+    "feel": "swing"
+  },
+  {
+    "title": "Parker's Mood",
+    "chineseTitle": "帕克的心情",
+    "bpm": 130,
+    "feel": "swing"
+  },
+  {
+    "title": "Peace",
+    "chineseTitle": "和平",
+    "bpm": 62,
+    "feel": "ballad"
+  },
+  {
+    "title": "Perdido",
+    "chineseTitle": "迷失",
+    "bpm": 150,
+    "feel": "latin"
+  },
+  {
+    "title": "Prelude To A Kiss",
+    "chineseTitle": "吻的前奏",
+    "bpm": 62,
+    "feel": "ballad"
+  },
+  {
+    "title": "Quiet Now",
+    "chineseTitle": "此刻安静",
+    "bpm": 62,
+    "feel": "ballad"
+  },
+  {
+    "title": "Ruby, My Dear",
+    "chineseTitle": "亲爱的鲁比",
+    "bpm": 62,
+    "feel": "ballad"
+  },
+  {
+    "title": "Samba De Orfeu",
+    "chineseTitle": "奥菲斯的桑巴",
+    "bpm": 135,
+    "feel": "bossa"
+  },
+  {
+    "title": "September In The Rain",
+    "chineseTitle": "雨中的九月",
+    "bpm": 130,
+    "feel": "swing"
+  },
+  {
+    "title": "Skylark",
+    "chineseTitle": "云雀",
+    "bpm": 62,
+    "feel": "ballad"
+  },
+  {
+    "title": "Smoke Gets In Your Eyes",
+    "chineseTitle": "烟雾迷眼",
+    "bpm": 62,
+    "feel": "ballad"
+  },
+  {
+    "title": "Softly, As In A Morning Sunrise",
+    "chineseTitle": "柔和如晨曦",
+    "bpm": 130,
+    "feel": "swing"
+  },
+  {
+    "title": "Some Other Time",
+    "chineseTitle": "改日再会",
+    "bpm": 62,
+    "feel": "ballad"
+  },
+  {
+    "title": "Speak Low",
+    "chineseTitle": "轻声说",
+    "bpm": 130,
+    "feel": "swing"
+  },
+  {
+    "title": "Spring Can Really Hang You Up The Most",
+    "chineseTitle": "春天最令人难忘",
+    "bpm": 62,
+    "feel": "ballad"
+  },
+  {
+    "title": "Star Dust",
+    "chineseTitle": "星尘",
+    "bpm": 62,
+    "feel": "ballad"
+  },
+  {
+    "title": "Sugar",
+    "chineseTitle": "糖",
+    "bpm": 130,
+    "feel": "swing"
+  },
+  {
+    "title": "Sweet And Lovely",
+    "chineseTitle": "甜美可人",
+    "bpm": 130,
+    "feel": "swing"
+  },
+  {
+    "title": "Sweet Lorraine",
+    "chineseTitle": "甜蜜的洛琳",
+    "bpm": 130,
+    "feel": "swing"
+  },
+  {
+    "title": "Tea For Two",
+    "chineseTitle": "二人茶",
+    "bpm": 130,
+    "feel": "swing"
+  },
+  {
+    "title": "Tenderly",
+    "chineseTitle": "温柔地",
+    "bpm": 62,
+    "feel": "ballad"
+  },
+  {
+    "title": "They Can't Take That Away From Me",
+    "chineseTitle": "谁也不能夺走",
+    "bpm": 130,
+    "feel": "swing"
+  },
+  {
+    "title": "This Can't Be Love",
+    "chineseTitle": "这不会是爱",
+    "bpm": 130,
+    "feel": "swing"
+  },
+  {
+    "title": "Triste",
+    "chineseTitle": "忧伤",
+    "bpm": 135,
+    "feel": "bossa"
+  },
+  {
+    "title": "Unforgettable",
+    "chineseTitle": "难忘",
+    "bpm": 62,
+    "feel": "ballad"
+  },
+  {
+    "title": "Up Jumped Spring",
+    "chineseTitle": "春天跃起",
+    "bpm": 150,
+    "feel": "waltz"
+  },
+  {
+    "title": "Very Early",
+    "chineseTitle": "清晨",
+    "bpm": 150,
+    "feel": "waltz"
+  },
+  {
+    "title": "Well You Needn't",
+    "chineseTitle": "你不必",
+    "bpm": 130,
+    "feel": "swing"
+  },
+  {
+    "title": "We'll Be Together Again",
+    "chineseTitle": "我们会再相聚",
+    "bpm": 62,
+    "feel": "ballad"
+  },
+  {
+    "title": "When I Fall In Love",
+    "chineseTitle": "当我坠入爱河",
+    "bpm": 62,
+    "feel": "ballad"
+  },
+  {
+    "title": "When Sunny Gets Blue",
+    "chineseTitle": "当桑妮忧郁时",
+    "bpm": 62,
+    "feel": "ballad"
+  },
+  {
+    "title": "Where Or When",
+    "chineseTitle": "何时何地",
+    "bpm": 130,
+    "feel": "swing"
+  },
+  {
+    "title": "Willow Weep For Me",
+    "chineseTitle": "柳树为我哭泣",
+    "bpm": 130,
+    "feel": "swing"
+  },
+  {
+    "title": "Yardbird Suite",
+    "chineseTitle": "鸟人组曲",
+    "bpm": 130,
+    "feel": "swing"
+  },
+  {
+    "title": "Yesterdays",
+    "chineseTitle": "昨日",
+    "bpm": 130,
+    "feel": "swing"
+  },
+  {
+    "title": "You And The Night And The Music",
+    "chineseTitle": "你夜晚和音乐",
+    "bpm": 130,
+    "feel": "swing"
+  },
+  {
+    "title": "You Are Too Beautiful",
+    "chineseTitle": "你太美丽",
+    "bpm": 62,
+    "feel": "ballad"
+  },
+  {
+    "title": "You Go To My Head",
+    "chineseTitle": "你令我心醉",
+    "bpm": 62,
+    "feel": "ballad"
+  },
+  {
+    "title": "You Stepped Out Of A Dream",
+    "chineseTitle": "你从梦中走来",
+    "bpm": 130,
+    "feel": "swing"
+  },
+  {
+    "title": "You've Changed",
+    "chineseTitle": "你变了",
+    "bpm": 62,
+    "feel": "ballad"
+  }
+]
