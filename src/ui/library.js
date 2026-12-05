@@ -1,3 +1,5 @@
+import { normalizeTitle } from "../melody/title.js";
+
 export const FEELS = {
   swing: "摇摆",
   blues: "蓝调",
@@ -22,7 +24,7 @@ export const TIPS = {
 };
 export function filterSongs(songs, filter = {}) {
   const q = (filter.query || "").trim().toLowerCase();
-  const fields = (s) => [s.title, s.chineseTitle, s.composer].map(v => (v || "").toLowerCase());
+  const fields = (s) => [s.title, s.chineseTitle, s.composer, s.chineseComposer].map(v => (v || "").toLowerCase());
   const rank = (s) => {
     const [title, chinese, composer] = fields(s);
     if (title.startsWith(q) || chinese.startsWith(q)) return 0;
@@ -86,4 +88,20 @@ export function sortSongs(songs, sort = "famous", query = "") {
               ? a.barCount - b.barCount
               : 0) || a.title.localeCompare(b.title),
   );
+}
+
+export function chineseKey(key) {
+  if (!key) return "未标调";
+  const match = /^([A-G])([#b♯♭]?)(.*)$/i.exec(key.trim());
+  if (!match) return key;
+  const accidental = {"#":"升", "♯":"升", b:"降", "♭":"降"}[match[2]] || "";
+  return `${accidental}${match[1].toUpperCase()}${/^(min|m|minor)/i.test(match[3]) ? "小调" : "大调"}`;
+}
+
+export function mergeTranslations(songs, titles = {}, composers = {}) {
+  return songs.map(song => ({
+    ...song,
+    chineseTitle: titles[normalizeTitle(song.title)] || song.chineseTitle || "",
+    chineseComposer: composers[song.composer] || "",
+  }));
 }

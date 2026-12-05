@@ -1687,5 +1687,17 @@
     "chineseTitle": "你变了",
     "bpm": 62,
     "feel": "ballad"
+  },
+  {
+    "title": "Killer Joe",
+    "chineseTitle": "",
+    "bpm": 120,
+    "feel": "swing"
+  },
+  {
+    "title": "Sister Sadie",
+    "chineseTitle": "",
+    "bpm": 160,
+    "feel": "swing"
   }
 ]

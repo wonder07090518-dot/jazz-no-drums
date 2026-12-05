@@ -1,3 +1,5 @@
+import { collectTreebank } from "./lib/treebank.mjs";
+import { collectExtra } from "./lib/extra-songs.mjs";
 import fs from "node:fs";
 import { fileURLToPath } from "node:url";
 import { expand } from "../src/arrangement/expand.js";
@@ -200,6 +202,13 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
     JSON.parse(fs.readFileSync(path)),
     JSON.parse(fs.readFileSync("data/famous.json")),
   );
+  const extra = collectExtra(result.songs, JSON.parse(fs.readFileSync("data/melody-aliases.json")));
+  result.songs.forEach(s => { s.source = "iReal/JazzStandards"; });
+  result.songs.push(...extra.entries.map(e => e.song));
+  const treebank = collectTreebank(result.songs);
+  result.songs.push(...treebank.songs);
+  result.report.treebank = { added: treebank.songs.length, failures: treebank.failures };
+  result.report.extra = { added: extra.entries.length, bySource: Object.fromEntries(["OpenEWLD", "FreedJazz"].map(source => [source, extra.entries.filter(e => e.song.source === source).length])), failures: extra.failures };
   fs.writeFileSync("data/library.json", JSON.stringify(result.songs, null, 2));
   fs.writeFileSync(
     "data/build-report.json",

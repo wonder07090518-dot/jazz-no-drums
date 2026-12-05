@@ -8,6 +8,7 @@
     "setup": "node tools/setup.mjs",
     "dev": "node tools/server.mjs",
     "test": "node --test",
+    "audit-ui": "node tools/ui-english-audit.mjs",
     "pack": "node tools/pack.mjs",
     "build-library": "node tools/build-library.mjs && node tools/build-melodies.mjs"
   },

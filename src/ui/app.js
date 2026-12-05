@@ -5,7 +5,7 @@ import { DEFAULT_BASS, migrateMixSettings } from "../audio/mix.js";
 import { exportWav } from "../audio/export.js";
 import { AudioEngine } from "../audio/engine.js";
 import { expand } from "../arrangement/expand.js";
-import { FEELS, TIPS, filterSongs, sortSongs } from "./library.js";
+import { FEELS, TIPS, filterSongs, sortSongs, chineseKey, mergeTranslations } from "./library.js";
 const $ = (id) => document.getElementById(id);
 const engine = new AudioEngine();
 window.jazzEngine = engine;
@@ -145,7 +145,7 @@ function renderRows() {
     name.textContent = s.chineseTitle || s.title;
     const english = document.createElement("div");
     english.className = "english";
-    english.textContent = s.chineseTitle ? s.title : s.composer;
+    english.textContent = s.chineseTitle ? s.title : "";
     const meta = document.createElement("div");
     meta.className = "meta";
     const badge = document.createElement("span");
@@ -153,7 +153,7 @@ function renderRows() {
     badge.textContent = s.difficulty?.level || "";
     meta.append(
       badge,
-      `　${FEELS[s.feel] || "摇摆"} · ${s.bpm} BPM · ${s.key || "未标调"}`,
+      `　${FEELS[s.feel] || "摇摆"} · ${s.bpm} BPM · ${chineseKey(s.key)}`,
     );
     const melodyBadge = document.createElement("span"); melodyBadge.className = melodyFor(s) ? "badge" : "badge no-melody"; melodyBadge.textContent = melodyFor(s) ? "有主旋律" : "无主旋律"; meta.append(" ", melodyBadge);
     main.append(name, english, meta);
@@ -187,11 +187,10 @@ function selectSong(s) {
   $("play").textContent = "▶ 播放";
   $("welcome").hidden = true;
   $("songView").hidden = false;
-  $("title").textContent = s.chineseTitle
-    ? `${s.chineseTitle} · ${s.title}`
-    : s.title;
+  $("title").textContent = s.chineseTitle || s.title;
+  $("originalTitle").textContent = s.chineseTitle ? s.title : "";
   $("subtitle").textContent =
-    `${s.composer || "作曲家未标注"}　·　${s.key || "未标调"}　·　${s.timeSignature}　·　${s.barCount} 小节`;
+    `${s.chineseComposer ? `${s.chineseComposer} / ${s.composer}` : (s.composer || "作曲家未标注")}　·　${chineseKey(s.key)}　·　${s.timeSignature}　·　${s.barCount} 小节`;
   $("feelTip").textContent =
     `${FEELS[s.feel] || s.feelLabel || "摇摆"} · ${TIPS[s.feel] || TIPS.swing}`;
   const old = saved[s.title] || {};
@@ -274,7 +273,7 @@ async function start() {
     persist("recents", recents);
     save();
   } catch (e) {
-    showError(`无法播放：${e.message} 请先运行初始化（npm run setup）。`);
+    showError(`无法播放：${e.message} 请先完成初始化。`);
   }
 }
 $("importMelody").onclick = () => $("melodyFile").click();
@@ -465,6 +464,9 @@ try {
   const response = await fetch("data/library.json");
   if (!response.ok) throw Error();
   songs = await response.json();
+  const loadMap = async path => { try { const r = await fetch(path); return r.ok ? await r.json() : {}; } catch { return {}; } };
+  const [titles, composers] = await Promise.all([loadMap("data/zh-titles.json"), loadMap("data/zh-composers.json")]);
+  songs = mergeTranslations(songs, titles, composers);
   for (const [value, label] of Object.entries(FEELS))
     $("feelFilter").add(new Option(label, value));
   for (const [id, target] of [["difficulty", "difficultyTags"], ["feelFilter", "feelTags"]]) {
@@ -477,12 +479,12 @@ try {
   for (const key of [
     ...new Set(songs.map((s) => s.key).filter(Boolean)),
   ].sort())
-    $("keyFilter").add(new Option(key, key));
+    $("keyFilter").add(new Option(chineseKey(key), key));
   updateList();
   selectSong(songs.find((s) => s.title === "Autumn Leaves") || songs[0]);
   if (!localStorage.getItem("guided")) $("guide").showModal();
 } catch (error) {
   showError(
-    `曲库加载失败：${error.message}。请先运行初始化（npm run setup）。`,
+    `曲库加载失败：${error.message}。请先完成初始化。`,
   );
 }
